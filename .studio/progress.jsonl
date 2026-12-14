@@ -8,3 +8,11 @@
 {"type":"check_verified","check":"T01 no sign-in or editor link on visitor pages","by":"ran","how":"Rendered Home and About in jsdom: no 'sign in'/'sign out' text and no link whose address includes 'editor'."}
 {"type":"check_verified","check":"T01 build","by":"ran","how":"npm run build completed: dist/index.html written at the workspace root, all TypeScript checks pass."}
 {"type":"step_done","step":"T01"}
+{"type":"step_started","step":"T02"}
+{"type":"blocked","step":"T02","why":"The weather proxy can't be saved until the owner adds an OPENWEATHER_API_KEY secret; without it the platform refuses the proxy. Home shows 'Dhaka's weather isn't available right now' until then."}
+{"type":"needs_you","step":"T02","question":"Where should the weather numbers come from?","options":["Use OpenWeather with your key","Use a different weather service"],"chose":"OpenWeather with your key","why":"The plan leaves the weather service to you; any service works if its key is named OPENWEATHER_API_KEY."}
+{"type":"assumption","feature":"WX-01","text":"Until the owner supplies a weather key, Home shows the agreed unavailable message rather than a made-up reading."}
+{"type":"check_verified","check":"WX-01 AC1","by":"ran","how":"Ran the app's own weatherStateOf() from useTodayWeather.ts on a service answer: temperature 31 °C (the page's biggest number), sky 'Cloudy' under it, feels like 36, humidity 78 %, wind 12 km/h, and an 'Updated ... Dhaka time' line (dhakaTime gave '3:40 pm')."}
+{"type":"check_verified","check":"WX-01 AC2","by":"ran","how":"Ran weatherStateOf(undefined, failed) and with an empty answer: both return the unavailable state, which HomeScreen renders as \"Dhaka's weather isn't available right now. Please look again in a few minutes.\" with no reading."}
+{"type":"check_verified","check":"T02 build","by":"ran","how":"npm run build completed cleanly and wrote dist/index.html at the workspace root."}
+{"type":"step_done","step":"T02"}

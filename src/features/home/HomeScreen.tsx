@@ -7,6 +7,7 @@ import type { ReactNode } from "react";
 import { FooterPart } from "../../app/layout/FooterPart";
 import { HeaderPart } from "../../app/layout/HeaderPart";
 import { useT } from "../../lib/i18n/LocalizationProvider";
+import { dhakaTime, useTodayWeatherState } from "./useTodayWeather";
 import "./HomeScreen.css";
 
 /** The situations the design shows: the screen as it usually is, then each one drawn. Show the one the real data or request is in. */
@@ -53,7 +54,10 @@ export function HomeScreen({ situation = "normal", onNavigate }: HomeScreenProps
     event.preventDefault();
     onNavigate(path);
   };
-  const error = situation === "error";
+  const weather = useTodayWeatherState();
+  // A reading the visitor cannot get is shown as the agreed unavailable message.
+  const error = situation === "error" || weather.state === "unavailable";
+  const reading = weather.state === "ready" ? weather.reading : undefined;
 
   return (
     <div className="studio-screen-home" style={{ display: "contents" }}>
@@ -122,24 +126,24 @@ export function HomeScreen({ situation = "normal", onNavigate }: HomeScreenProps
             <div className="hm-weather-body">
               <div>
                 <div className="hm-temp-block">
-                  <div className="hm-temp">{t("weather.temperature")}<sup>{t("weather.unitTemp")}</sup></div>
-                  <div className="hm-sky">{t("weather.sky")} <small>{t("weather.place")}</small></div>
+                  <div className="hm-temp">{reading ? reading.temperature : t("weather.temperature")}<sup>{t("weather.unitTemp")}</sup></div>
+                  <div className="hm-sky">{reading ? reading.sky : t("weather.sky")} <small>{t("weather.place")}</small></div>
                 </div>
                 <div className="hm-facts">
                   <div className="hm-fact">
                     <div className="hm-fact-label">{t("weather.feelsLike")}</div>
-                    <div className="hm-fact-value">{t("weather.feels")}<span>{t("weather.unitTemp")}</span></div>
+                    <div className="hm-fact-value">{reading ? reading.feelsLike : t("weather.feels")}<span>{t("weather.unitTemp")}</span></div>
                   </div>
                   <div className="hm-fact">
                     <div className="hm-fact-label">{t("weather.humidity")}</div>
-                    <div className="hm-fact-value">{t("weather.humidityValue")}<span>{t("weather.unitHumidity")}</span></div>
+                    <div className="hm-fact-value">{reading ? reading.humidity : t("weather.humidityValue")}<span>{t("weather.unitHumidity")}</span></div>
                   </div>
                   <div className="hm-fact">
                     <div className="hm-fact-label">{t("weather.wind")}</div>
-                    <div className="hm-fact-value">{t("weather.windValue")}<span>{t("weather.unitWind")}</span></div>
+                    <div className="hm-fact-value">{reading ? reading.windKmh : t("weather.windValue")}<span>{t("weather.unitWind")}</span></div>
                   </div>
                 </div>
-                <p className="hm-updated">{t("home.updated")} <b>{t("weather.readAt")}</b>, {t("home.updatedSuffix")}</p>
+                <p className="hm-updated">{t("home.updated")} <b>{reading ? dhakaTime(reading.observedAt) : t("weather.readAt")}</b>, {t("home.updatedSuffix")}</p>
               </div>
               <figure className="hm-plate-wrap">
                 <svg className="hm-plate" viewBox="0 0 300 180" role="img" aria-label={t("home.plate.alt")}>

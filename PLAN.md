@@ -16,3 +16,9 @@ Every line is a step of this build. `[x]` marks one that is built and whose buil
 - [x] Show the Home weather-unavailable state (no skill)
 - [x] Push the app's English words (`blocks-localization-configuration`)
 - [x] Check and build app
+
+## T02 Today's weather on Home
+- [ ] Create the weather proxy with the owner's key as a secret (`blocks-proxy`, `blocks-secrets`) (blocked: owner key needed)
+- [x] Read today's weather on Home through the proxy (no skill)
+- [x] Show the weather-unavailable message when the reading fails (no skill)
+- [x] Check and build app
