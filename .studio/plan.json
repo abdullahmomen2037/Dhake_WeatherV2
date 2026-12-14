@@ -2,8 +2,6 @@
   "plan": 1,
   "title": "First version",
   "buildNow": [
-    "T03",
-    "T04",
     "T05"
   ],
   "steps": [
@@ -36,7 +34,7 @@
       ],
       "redraws": null,
       "doneWhen": "WX-02 AC1\u2013AC2 hold",
-      "built": false
+      "built": true
     },
     {
       "key": "T04",
@@ -47,7 +45,7 @@
       ],
       "redraws": null,
       "doneWhen": "WX-03 AC1\u2013AC3 and ED-01 AC1\u2013AC3 hold",
-      "built": false
+      "built": true
     },
     {
       "key": "T05",
@@ -62,27 +60,6 @@
   ],
   "features": [
     {
-      "key": "WX-02",
-      "name": "Five-day forecast",
-      "area": "Weather",
-      "change": "add",
-      "checks": [
-        "WX-02 AC1",
-        "WX-02 AC2"
-      ]
-    },
-    {
-      "key": "WX-03",
-      "name": "Announcements on Home",
-      "area": "Weather",
-      "change": "add",
-      "checks": [
-        "WX-03 AC1",
-        "WX-03 AC2",
-        "WX-03 AC3"
-      ]
-    },
-    {
       "key": "ST-03",
       "name": "Contact page and form",
       "area": "Pages",
@@ -91,17 +68,6 @@
         "ST-03 AC1",
         "ST-03 AC2",
         "ST-03 AC3"
-      ]
-    },
-    {
-      "key": "ED-01",
-      "name": "Edit the site\u0027s content",
-      "area": "Editors\u0027 area",
-      "change": "add",
-      "checks": [
-        "ED-01 AC1",
-        "ED-01 AC2",
-        "ED-01 AC3"
       ]
     }
   ]

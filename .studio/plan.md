@@ -41,56 +41,33 @@ A small site that tells a visitor what Dhaka's weather is right now, what the ne
 - The site is in English.
 
 **What it must do**: each is checked when it is built.
-- WX-02 AC1: When a visitor opens **Home**, they see the heading **Next 5 days** and five rows, the first one named tomorrow's day.
-- WX-02 AC2: When the forecast does not answer as a visitor opens **Home**, they see "The forecast isn't available right now."
-- WX-03 AC1: When an editor saves an announcement titled "Heat advisory" with today between **Starts on** and **Ends on**, a visitor opening **Home** sees "Heat advisory" above **Next 5 days**.
-- WX-03 AC2: When an editor opens **Announcements** with none saved, they see "No announcements yet. Add the first one."
-- WX-03 AC3: When an editor turns **Published** off on a running announcement and saves, a visitor opening **Home** no longer sees it.
 - ST-03 AC1: When a visitor fills **Your name** with "Rahim", **Email** with "rahim@example.com" and **Message** with "Is the site free?", then taps **Send** on **Contact**, they see "Thanks, your message is with the team."
 - ST-03 AC2: When a visitor taps **Send** on **Contact** with **Message** empty, they see "Please fill in your name, email and message."
 - ST-03 AC3: When an editor opens **Messages** at /editor after a visitor sent "Is the site free?", they see that message with the name "Rahim" and the email "rahim@example.com".
-- ED-01 AC1: When an invited editor signs in at /editor, they land on **Announcements** with a **New announcement** button.
-- ED-01 AC2: When someone who was not invited signs in at /editor, they see "This area is for the site's editors."
-- ED-01 AC3: When an editor taps **Sign out** in /editor, they return to the sign-in page and /editor no longer opens.
 
 **What this plan does**
-- Adds WX-02 Five-day forecast
-- Adds WX-03 Announcements on Home
 - Adds ST-03 Contact page and form
-- Adds ED-01 Edit the site's content
 
 **Built with (Blocks)**: what the plan says each feature uses and why. `.studio/blocks-usage.md` starts from these lines: keep each, and add what a feature needs that they miss.
-- WX-02 Five-day forecast
-  - proxies: Fetches Dhaka's five-day forecast from the weather service. Needs from the owner: Your account and API key for the weather service.
-  - secrets: Keeps your weather service key out of the site. Needs from the owner: The API key for the weather service.
-- WX-03 Announcements on Home
-  - public records: Visitors read the announcements that are running today.
-  - records: Keeps each announcement and its dates for the team.
 - ST-03 Contact page and form
   - records: Keeps each message the visitor sends for the team to read.
-- ED-01 Edit the site's content
-  - sign-in: Editors sign in on the hosted sign-in page before the area opens.
-  - roles: Only the Editor role opens /editor and its lists.
-  - invitations: The team is invited by email and sets their own password.
-  - email: Sends the invitation email to each editor. Needs from the owner: The project's email set up once, so invitations reach your editors.
-  - records: Holds the announcements and the messages the team works with here.
-
-**Only the owner can supply**: build the rest, and name what is still missing in your summary.
-- WX-02 (proxies): Your account and API key for the weather service.
-- WX-02 (secrets): The API key for the weather service.
-- ED-01 (email): The project's email set up once, so invitations reach your editors.
 
 **Build steps**
 - [x] **T01 The site's pages and top bar** — Covers ST-01 (Home page), ST-02 (About page). Done when ST-01 AC1–AC2 and ST-02 AC1 hold
 - [x] **T02 Today's weather on Home** — Covers WX-01 (Today's weather in Dhaka). Done when WX-01 AC1–AC2 hold
-- [ ] **T03 The next five days** — Covers WX-02 (Five-day forecast). Done when WX-02 AC1–AC2 hold
-- [ ] **T04 Announcements on Home and the editors' area** — Covers WX-03 (Announcements on Home), ED-01 (Edit the site's content). Done when WX-03 AC1–AC3 and ED-01 AC1–AC3 hold
+- [x] **T03 The next five days** — Covers WX-02 (Five-day forecast). Done when WX-02 AC1–AC2 hold
+- [x] **T04 Announcements on Home and the editors' area** — Covers WX-03 (Announcements on Home), ED-01 (Edit the site's content). Done when WX-03 AC1–AC3 and ED-01 AC1–AC3 hold
 - [ ] **T05 Contact form and the messages the team reads** — Covers ST-03 (Contact page and form). Done when ST-03 AC1–AC3 hold
 
-This run builds T03, T04, T05, one step at a time: Studio gives you each step when the one before it is done.
+Build now: T05
 
 ## The project
 
 This app is one of 1 in this project; they share sign-in, roles, record types (Data schemas), files and translations.
 
-Roles in the project: System User. Reuse them by name; don't create a second Organiser or an Admin beside an Administrator.
+Reuse these record types; never create a second one under a similar name, and never change one another app keeps (push only the schemas this plan owns):
+- Announcement (kept by this app): title, message, startsOn, endsOn, published
+- ContactMessage (kept by this app): name, email, message, sentAt
+
+
+Roles in the project: System User, Editor (used by Generate simple Dhaka weather). Reuse them by name; don't create a second Organiser or an Admin beside an Administrator.
