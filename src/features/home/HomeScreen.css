@@ -135,7 +135,7 @@
     line-height: 1;
     margin-top: 0.18em;
     letter-spacing: 0;
-    color: hsl(var(--primary-text));
+    color: hsl(var(--info));
   }
   .hm-sky {
     font-family: var(--font-heading);
