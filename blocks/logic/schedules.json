@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "cliVersion": "0.12.0",
+    "note": "Read-only snapshot written by 'blocks pull'. Editing it changes nothing; use the blocks <service> commands, then pull again.",
+    "pulledAt": "2026-12-14T13:35:53.654Z",
+    "readOnly": true,
+    "secretsRedacted": true,
+    "tenantId": "P6a08c60d33714d3b923a84bb0d74e62d",
+    "service": "logic"
+  },
+  "data": {
+    "totalCount": 0,
+    "data": null,
+    "errors": null
+  }
+}

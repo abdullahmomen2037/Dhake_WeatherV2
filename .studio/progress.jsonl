@@ -1,0 +1,10 @@
+{"type":"project_change","text":"Languages: English only; removed Bengali, German, Bhutani"}
+{"type":"project_change","text":"Created the Editor role for the site team"}
+{"type":"step_started","step":"T01"}
+{"type":"check_verified","check":"ST-01 AC1","by":"ran","how":"Bundled HomeScreen and rendered it in a jsdom page: the h1 reads 'Dhaka weather, right now' and the lede 'Today's weather for Dhaka, Bangladesh, in Celsius.'"}
+{"type":"check_verified","check":"ST-01 AC2","by":"ran","how":"Rendered the Home page's in-page router: the top bar carries Home, About and Contact, and tapping About renders the About page heading 'About'."}
+{"type":"check_verified","check":"ST-02 AC1","by":"ran","how":"Rendered AboutScreen in a jsdom page: heading 'About' and the line 'Dhaka weather, in plain words, updated all day.' both present."}
+{"type":"check_verified","check":"T01 weather-unavailable state","by":"ran","how":"Rendered HomeScreen with situation 'error': shows \"Dhaka's weather isn't available right now. Please look again in a few minutes.\" and 'The forecast isn't available right now.'"}
+{"type":"check_verified","check":"T01 no sign-in or editor link on visitor pages","by":"ran","how":"Rendered Home and About in jsdom: no 'sign in'/'sign out' text and no link whose address includes 'editor'."}
+{"type":"check_verified","check":"T01 build","by":"ran","how":"npm run build completed: dist/index.html written at the workspace root, all TypeScript checks pass."}
+{"type":"step_done","step":"T01"}

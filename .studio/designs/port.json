@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "ported": [
+    {
+      "kind": "part",
+      "key": "header",
+      "name": "Site header",
+      "component": "HeaderPart",
+      "files": [
+        "src/app/layout/HeaderPart.tsx",
+        "src/app/layout/HeaderPart.css"
+      ],
+      "situations": [],
+      "parts": []
+    },
+    {
+      "kind": "part",
+      "key": "footer",
+      "name": "Site footer",
+      "component": "FooterPart",
+      "files": [
+        "src/app/layout/FooterPart.tsx",
+        "src/app/layout/FooterPart.css"
+      ],
+      "situations": [],
+      "parts": []
+    },
+    {
+      "kind": "screen",
+      "key": "home",
+      "name": "Home",
+      "component": "HomeScreen",
+      "files": [
+        "src/features/home/HomeScreen.tsx",
+        "src/features/home/HomeScreen.css"
+      ],
+      "situations": [
+        "error"
+      ],
+      "parts": [
+        "header",
+        "footer"
+      ]
+    }
+  ],
+  "notPorted": [],
+  "checkedWith": "starter"
+}

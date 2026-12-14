@@ -1,0 +1,18 @@
+# Plan
+
+Every line is a step of this build. `[x]` marks one that is built and whose build is green.
+
+## Branding and shell
+- [x] Brand the shell and page frame (name, tokens, fonts, theme switch) (no skill)
+- [x] Confine the app to English and the `app-0ca8b49c` words module (`blocks-localization-configuration`)
+- [x] Route Home and About to the ported screens, visitor pages only (no skill)
+
+## Records and roles
+- [x] Create the Editor role (`blocks-iam-access-control`)
+
+## T01 The site's pages and top bar
+- [x] Wire Home with real words, the shared header and footer (no skill)
+- [x] Build the About page from its feature (no skill)
+- [x] Show the Home weather-unavailable state (no skill)
+- [x] Push the app's English words (`blocks-localization-configuration`)
+- [x] Check and build app

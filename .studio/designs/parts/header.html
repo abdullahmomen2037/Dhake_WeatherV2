@@ -1,0 +1,121 @@
+<style>
+    .mh-header { border-bottom: 1px solid hsl(var(--border)); background: hsl(var(--background)); }
+    .mh-bar { flex-direction: column; align-items: stretch; gap: 0; padding-top: calc(16px * var(--space-scale, 1)); padding-bottom: 0; }
+    .mh-masthead { display: flex; align-items: flex-start; justify-content: space-between; gap: calc(16px * var(--space-scale, 1)); }
+    .mh-brand-slot { flex: 1; min-width: 0; }
+    .mh-switch-slot { display: flex; align-items: center; justify-content: flex-end; min-height: 32px; }
+    .mh-name { display: inline-block; font-family: var(--font-heading); font-size: clamp(28px, 5.4vw, 46px); line-height: 1.02; letter-spacing: -0.02em; font-weight: 600; color: hsl(var(--foreground)); text-decoration: none; text-align: center; padding-bottom: calc(12px * var(--space-scale, 1)); }
+    .mh-links { display: flex; align-items: center; justify-content: center; gap: calc(28px * var(--space-scale, 1)); padding: calc(10px * var(--space-scale, 1)) 0; }
+    .mh-links a { font-family: var(--font-sans); font-size: 12px; font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.16em; color: hsl(var(--muted-foreground)); text-decoration: none; padding-bottom: 3px; border-bottom: 1px solid transparent; }
+    .mh-links a:hover { color: hsl(var(--primary-text)); border-bottom-color: hsl(var(--primary)); }
+    .mh-links a.is-current { color: hsl(var(--foreground)); border-bottom-color: hsl(var(--foreground)); }
+    .mh-rule { border-top: 1px solid hsl(var(--foreground)); border-bottom: 1px solid hsl(var(--foreground)); height: 4px; }
+    .mh-narrow-row { display: flex; align-items: center; justify-content: space-between; gap: calc(12px * var(--space-scale, 1)); padding-bottom: calc(8px * var(--space-scale, 1)); }
+    .mh-narrow-links { display: flex; gap: calc(16px * var(--space-scale, 1)); }
+    .mh-narrow-links a { font-size: 12px; font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.16em; color: hsl(var(--muted-foreground)); text-decoration: none; }
+    .mh-narrow-links a.is-current { color: hsl(var(--foreground)); }
+    .mh-editor-bar { display: flex; align-items: center; gap: calc(16px * var(--space-scale, 1)); padding: calc(12px * var(--space-scale, 1)) 0; flex-wrap: nowrap; }
+    .mh-editor-name { font-family: var(--font-heading); font-size: 19px; letter-spacing: -0.01em; color: hsl(var(--foreground)); white-space: nowrap; }
+    .mh-editor-tag { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: hsl(var(--muted-foreground)); white-space: nowrap; }
+    .mh-editor-nav { display: flex; align-items: center; gap: calc(20px * var(--space-scale, 1)); }
+    .mh-editor-nav a, .mh-editor-nav .mh-editor-nav-item { font-size: 13px; letter-spacing: 0.04em; color: hsl(var(--muted-foreground)); text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; white-space: nowrap; }
+    .mh-editor-nav .is-current { color: hsl(var(--foreground)); border-bottom-color: hsl(var(--foreground)); }
+    .mh-editor-right { display: flex; align-items: center; gap: calc(12px * var(--space-scale, 1)); margin-left: auto; }
+    @media (max-width: 860px) {
+      .mh-name { text-align: left; font-size: clamp(26px, 7vw, 34px); }
+      .mh-narrow-row { padding-top: calc(4px * var(--space-scale, 1)); }
+      .mh-editor-bar { flex-wrap: wrap; row-gap: calc(8px * var(--space-scale, 1)); }
+      .mh-editor-right { width: 100%; margin-left: 0; justify-content: space-between; }
+    }
+  </style>
+  <header class="mh-header" data-variant="visitor" data-eid="e1">
+    <div class="ds-bar mh-bar" data-eid="e2">
+      <div class="mh-masthead" data-eid="e3">
+        <span class="mh-brand-slot ds-only-wide" aria-hidden="true" data-eid="e4"></span>
+        <div class="mh-brand-slot" data-eid="e5">
+          <a class="mh-name" data-goto="home" data-sample="site.name" data-eid="e6">Dhaka Weather</a>
+          <nav class="mh-links ds-only-wide" aria-label="Pages" data-eid="e7">
+            <a data-goto="home" class="is-current" data-eid="e8">Home</a>
+            <a data-goto="about" data-eid="e9">About</a>
+            <a data-goto="contact" data-eid="e10">Contact</a>
+          </nav>
+        </div>
+        <div class="mh-switch-slot ds-only-wide" data-eid="e11">
+          <div class="ds-theme-switch" role="group" aria-label="Colour mode" data-eid="e12">
+            <button class="ds-active" aria-label="Light" data-eid="e13"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+            <button aria-label="Dark" data-eid="e14"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+            <button aria-label="Auto" data-eid="e15"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="mh-rule" aria-hidden="true" data-eid="e16"></div>
+      <div class="mh-narrow-row ds-only-narrow" data-eid="e17">
+        <nav class="mh-narrow-links" aria-label="Pages" data-eid="e18">
+          <a data-goto="home" class="is-current" data-eid="e19">Home</a>
+          <a data-goto="about" data-eid="e20">About</a>
+          <a data-goto="contact" data-eid="e21">Contact</a>
+        </nav>
+        <details class="ds-menu">
+          <summary class="ds-menu-button" aria-label="Open the menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+          <div class="ds-menu-list" data-eid="e22">
+            <a data-goto="home" data-eid="e23">Home</a>
+            <a data-goto="about" data-eid="e24">About</a>
+            <a data-goto="contact" data-eid="e25">Contact</a>
+            <div class="ds-theme-switch" role="group" aria-label="Colour mode" data-eid="e26">
+              <button class="ds-active" aria-label="Light" data-eid="e27"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+              <button aria-label="Dark" data-eid="e28"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+              <button aria-label="Auto" data-eid="e29"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg></button>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <header class="mh-header" data-variant="editor" hidden data-eid="e30">
+    <div class="ds-bar mh-bar" data-eid="e31">
+      <div class="mh-editor-bar" data-eid="e32">
+        <a class="mh-editor-name" data-goto="announcements" data-eid="e33">Dhaka Weather</a>
+        <span class="mh-editor-tag" data-eid="e34">Editors</span>
+        <nav class="mh-editor-nav ds-only-wide" aria-label="Editors' area" data-eid="e35">
+          <a class="mh-editor-nav-item is-current" data-goto="announcements" data-eid="e36">Announcements</a>
+          <a class="mh-editor-nav-item" data-goto="messages" data-eid="e37">Messages</a>
+        </nav>
+        <div class="mh-editor-right" data-eid="e38">
+          <details class="ds-menu">
+            <summary class="ds-user" aria-label="Your account">
+              <span class="ds-avatar" data-sample data-eid="e39">NS</span>
+              <span class="ds-user-text" data-eid="e40">
+                <b class="ds-user-name" data-sample="me.name">Nusrat Sultana</b>
+                <span class="ds-user-role" data-sample="me.role" data-eid="e41">Editor</span>
+              </span>
+            </summary>
+            <div class="ds-menu-list" data-eid="e42">
+              <a data-goto="announcements" data-eid="e43">Announcements</a>
+              <a data-goto="messages" data-eid="e44">Messages</a>
+              <a data-goto="editor-sign-in" data-eid="e45">Sign out</a>
+            </div>
+          </details>
+          <div class="ds-theme-switch ds-only-wide" role="group" aria-label="Colour mode" data-eid="e46">
+            <button class="ds-active" aria-label="Light" data-eid="e47"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+            <button aria-label="Dark" data-eid="e48"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+            <button aria-label="Auto" data-eid="e49"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg></button>
+          </div>
+          <details class="ds-menu ds-only-narrow">
+            <summary class="ds-menu-button" aria-label="Open the menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+            <div class="ds-menu-list" data-eid="e50">
+              <a data-goto="announcements" data-eid="e51">Announcements</a>
+              <a data-goto="messages" data-eid="e52">Messages</a>
+              <a data-goto="editor-sign-in" data-eid="e53">Sign out</a>
+              <div class="ds-theme-switch" role="group" aria-label="Colour mode" data-eid="e54">
+                <button class="ds-active" aria-label="Light" data-eid="e55"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+                <button aria-label="Dark" data-eid="e56"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+                <button aria-label="Auto" data-eid="e57"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg></button>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+      <div class="mh-rule" aria-hidden="true" data-eid="e58"></div>
+    </div>
+  </header>

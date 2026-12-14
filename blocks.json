@@ -1,8 +1,8 @@
 {
   "project": {
     "tenantId": "P6a08c60d33714d3b923a84bb0d74e62d",
-    "apiUrl": "https://dev-api.blocksdevelopers.com",
-    "appDomain": ""
+    "apiUrl": "https://blocksapi.dev.slsblx.com",
+    "appDomain": "https://P6a08c60d33714d3b923a84bb0d74e62d-0ca8b49c-0466-4ebd-b966-de997ee4b788.slsblx.com"
   },
   "data": {
     "schemas": "blocks/data/schemas",

@@ -1,0 +1,2769 @@
+{
+  "version": 1,
+  "target": ".studio/look/1a1d5b67-5375-4b3c-9086-c0f18efeb8e4/home-0.html",
+  "kind": "file",
+  "situation": "error",
+  "startedAt": "2026-12-14T13:34:25.892Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/1a1d5b67-5375-4b3c-9086-c0f18efeb8e4/home-0.html",
+      "situation": {
+        "name": "error",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 390,
+        "height": 3154,
+        "title": "Home",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "D haka weather, right now",
+          "text": "Dhaka weather, right now",
+          "classes": "ds-h1",
+          "eid": "e27",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 471,
+            "width": 358,
+            "height": 118
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 126
+          },
+          "page": {
+            "x": 16,
+            "y": 433,
+            "width": 358,
+            "height": 251
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 7,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "error"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dhaka Weather Home About Contact Home About Contact Home About Contact",
+          "classes": "mh-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 127
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Dhaka Weather Today's weather for Dhaka, Bangladesh, in Celsius, with the next …",
+          "classes": "mf-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Next 5 days",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2687,
+            "width": 390,
+            "height": 467
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".mh-header { border-bottom: 1px solid hsl(var(--border)); background: hsl(var(-…",
+          "classes": "hm-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 3154
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 127
+          },
+          "content": {
+            "left": 16,
+            "right": 215
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Dhaka's weather isn't available right now. Please look agai…",
+          "box": {
+            "x": 0,
+            "y": 127,
+            "width": 390,
+            "height": 306
+          },
+          "content": {
+            "left": 16,
+            "right": 367
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "D haka weather, right now",
+          "box": {
+            "x": 16,
+            "y": 471,
+            "width": 358,
+            "height": 118
+          },
+          "content": {
+            "left": 16,
+            "right": 297
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2687,
+            "width": 390,
+            "height": 467
+          },
+          "content": {
+            "left": 16,
+            "right": 373
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "error",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "about",
+          "text": "About"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "about",
+          "text": "About"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "error"
+        },
+        {
+          "role": "heading",
+          "name": "Dhaka's weather isn't available right now. Please look again in a few minutes.",
+          "level": 2,
+          "depth": 1,
+          "state": "error"
+        },
+        {
+          "role": "heading",
+          "name": "D haka weather, right now",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "A toned ink drawing of clouds over Dhaka",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Heat advisory",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Afternoon showers expected",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Next 5 days",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka Weather",
+        "Home",
+        "About",
+        "Contact",
+        "Dhaka's weather isn't available right now. Please look again in a few minutes.",
+        "The forecast isn't available right now.",
+        "No. 1 · Dhaka",
+        "D",
+        "haka weather, right now",
+        "Today's weather for Dhaka, Bangladesh, in Celsius.",
+        "The forecast",
+        "31",
+        "°C",
+        "Cloudy",
+        "Dhaka, Asia/Dhaka",
+        "Feels like",
+        "36",
+        "°C",
+        "Humidity",
+        "78",
+        "%",
+        "Wind",
+        "12",
+        "km/h",
+        "Updated",
+        "3:40 pm",
+        ", Dhaka time",
+        "Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.",
+        "Announcements",
+        "Heat advisory",
+        "Until 18 May",
+        "Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.",
+        "Afternoon showers expected",
+        "Until 16 May",
+        "Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.",
+        "Next 5 days",
+        "Tomorrow and the four days that follow, highs and lows in Celsius.",
+        "Friday",
+        "16 May",
+        "Showers, heavy at times",
+        "33°",
+        "26°",
+        "Saturday",
+        "17 May",
+        "Partly cloudy",
+        "35°",
+        "27°",
+        "Sunday",
+        "18 May",
+        "Sunny",
+        "37°",
+        "28°",
+        "Monday",
+        "19 May",
+        "Cloudy",
+        "34°",
+        "26°",
+        "Tuesday",
+        "20 May",
+        "Thunderstorms in the afternoon",
+        "32°",
+        "25°",
+        "Dhaka Weather",
+        "Today's weather for Dhaka, Bangladesh, in Celsius, with the next five days and notes from the team.",
+        "Pages",
+        "Home",
+        "About",
+        "Contact",
+        "Where the weather comes from",
+        "Readings come from a weather service and are shown in Dhaka time. Temperatures are in Celsius and wind in kilometres per hour.",
+        "Every reading in Dhaka time, Asia/Dhaka"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - text: Dhaka Weather\n  - navigation \"Pages\": Home About Contact\n  - group:\n    - img\n  - separator\n  - heading \"Dhaka's weather isn't available right now. Please look again in a few minutes.\" [level=2]\n  - paragraph: The forecast isn't available right now.\n  - text: No. 1 · Dhaka\n  - heading \"haka weather, right now\" [level=1]\n  - paragraph: Today's weather for Dhaka, Bangladesh, in Celsius.\n  - text: The forecast 31\n  - superscript: °C\n  - text: Cloudy Dhaka, Asia/Dhaka Feels like 36°C Humidity 78% Wind 12km/h\n  - paragraph: Updated 3:40 pm, Dhaka time\n  - 'figure \"Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.\"':\n    - img \"A toned ink drawing of clouds over Dhaka\"\n    - text: \"Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.\"\n  - text: Announcements\n  - heading \"Heat advisory\" [level=3]\n  - text: Until 18 May\n  - paragraph: Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.\n  - heading \"Afternoon showers expected\" [level=3]\n  - text: Until 16 May\n  - paragraph: Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.\n  - text: Next 5 days\n  - heading \"Next 5 days\" [level=2]\n  - paragraph: Tomorrow and the four days that follow, highs and lows in Celsius.\n  - text: Friday 16 May Showers, heavy at times 33°26° Saturday 17 May Partly cloudy 35°27° Sunday 18 May Sunny 37°28° Monday 19 May Cloudy 34°26° Tuesday 20 May Thunderstorms in the afternoon 32°25° Dhaka Weather\n  - paragraph: Today's weather for Dhaka, Bangladesh, in Celsius, with the next five days and notes from the team.\n  - text: Pages Home About Contact Where the weather comes from\n  - paragraph: Readings come from a weather service and are shown in Dhaka time. Temperatures are in Celsius and wind in kilometres per hour.\n  - text: Every reading in Dhaka time, Asia/Dhaka\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/1a1d5b67-5375-4b3c-9086-c0f18efeb8e4/home-0.html",
+      "situation": {
+        "name": "error",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 390,
+        "height": 3154,
+        "title": "Home",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "D haka weather, right now",
+          "text": "Dhaka weather, right now",
+          "classes": "ds-h1",
+          "eid": "e27",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 471,
+            "width": 358,
+            "height": 118
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 126
+          },
+          "page": {
+            "x": 16,
+            "y": 433,
+            "width": 358,
+            "height": 251
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 7,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "error"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dhaka Weather Home About Contact Home About Contact Home About Contact",
+          "classes": "mh-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 127
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Dhaka Weather Today's weather for Dhaka, Bangladesh, in Celsius, with the next …",
+          "classes": "mf-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Next 5 days",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2687,
+            "width": 390,
+            "height": 467
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".mh-header { border-bottom: 1px solid hsl(var(--border)); background: hsl(var(-…",
+          "classes": "hm-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 3154
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 127
+          },
+          "content": {
+            "left": 16,
+            "right": 215
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Dhaka's weather isn't available right now. Please look agai…",
+          "box": {
+            "x": 0,
+            "y": 127,
+            "width": 390,
+            "height": 306
+          },
+          "content": {
+            "left": 16,
+            "right": 367
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "D haka weather, right now",
+          "box": {
+            "x": 16,
+            "y": 471,
+            "width": 358,
+            "height": 118
+          },
+          "content": {
+            "left": 16,
+            "right": 297
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2687,
+            "width": 390,
+            "height": 467
+          },
+          "content": {
+            "left": 16,
+            "right": 373
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "error",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "about",
+          "text": "About"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "about",
+          "text": "About"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "error"
+        },
+        {
+          "role": "heading",
+          "name": "Dhaka's weather isn't available right now. Please look again in a few minutes.",
+          "level": 2,
+          "depth": 1,
+          "state": "error"
+        },
+        {
+          "role": "heading",
+          "name": "D haka weather, right now",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "A toned ink drawing of clouds over Dhaka",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Heat advisory",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Afternoon showers expected",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Next 5 days",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka Weather",
+        "Home",
+        "About",
+        "Contact",
+        "Dhaka's weather isn't available right now. Please look again in a few minutes.",
+        "The forecast isn't available right now.",
+        "No. 1 · Dhaka",
+        "D",
+        "haka weather, right now",
+        "Today's weather for Dhaka, Bangladesh, in Celsius.",
+        "The forecast",
+        "31",
+        "°C",
+        "Cloudy",
+        "Dhaka, Asia/Dhaka",
+        "Feels like",
+        "36",
+        "°C",
+        "Humidity",
+        "78",
+        "%",
+        "Wind",
+        "12",
+        "km/h",
+        "Updated",
+        "3:40 pm",
+        ", Dhaka time",
+        "Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.",
+        "Announcements",
+        "Heat advisory",
+        "Until 18 May",
+        "Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.",
+        "Afternoon showers expected",
+        "Until 16 May",
+        "Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.",
+        "Next 5 days",
+        "Tomorrow and the four days that follow, highs and lows in Celsius.",
+        "Friday",
+        "16 May",
+        "Showers, heavy at times",
+        "33°",
+        "26°",
+        "Saturday",
+        "17 May",
+        "Partly cloudy",
+        "35°",
+        "27°",
+        "Sunday",
+        "18 May",
+        "Sunny",
+        "37°",
+        "28°",
+        "Monday",
+        "19 May",
+        "Cloudy",
+        "34°",
+        "26°",
+        "Tuesday",
+        "20 May",
+        "Thunderstorms in the afternoon",
+        "32°",
+        "25°",
+        "Dhaka Weather",
+        "Today's weather for Dhaka, Bangladesh, in Celsius, with the next five days and notes from the team.",
+        "Pages",
+        "Home",
+        "About",
+        "Contact",
+        "Where the weather comes from",
+        "Readings come from a weather service and are shown in Dhaka time. Temperatures are in Celsius and wind in kilometres per hour.",
+        "Every reading in Dhaka time, Asia/Dhaka"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - text: Dhaka Weather\n  - navigation \"Pages\": Home About Contact\n  - group:\n    - img\n  - separator\n  - heading \"Dhaka's weather isn't available right now. Please look again in a few minutes.\" [level=2]\n  - paragraph: The forecast isn't available right now.\n  - text: No. 1 · Dhaka\n  - heading \"haka weather, right now\" [level=1]\n  - paragraph: Today's weather for Dhaka, Bangladesh, in Celsius.\n  - text: The forecast 31\n  - superscript: °C\n  - text: Cloudy Dhaka, Asia/Dhaka Feels like 36°C Humidity 78% Wind 12km/h\n  - paragraph: Updated 3:40 pm, Dhaka time\n  - 'figure \"Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.\"':\n    - img \"A toned ink drawing of clouds over Dhaka\"\n    - text: \"Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.\"\n  - text: Announcements\n  - heading \"Heat advisory\" [level=3]\n  - text: Until 18 May\n  - paragraph: Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.\n  - heading \"Afternoon showers expected\" [level=3]\n  - text: Until 16 May\n  - paragraph: Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.\n  - text: Next 5 days\n  - heading \"Next 5 days\" [level=2]\n  - paragraph: Tomorrow and the four days that follow, highs and lows in Celsius.\n  - text: Friday 16 May Showers, heavy at times 33°26° Saturday 17 May Partly cloudy 35°27° Sunday 18 May Sunny 37°28° Monday 19 May Cloudy 34°26° Tuesday 20 May Thunderstorms in the afternoon 32°25° Dhaka Weather\n  - paragraph: Today's weather for Dhaka, Bangladesh, in Celsius, with the next five days and notes from the team.\n  - text: Pages Home About Contact Where the weather comes from\n  - paragraph: Readings come from a weather service and are shown in Dhaka time. Temperatures are in Celsius and wind in kilometres per hour.\n  - text: Every reading in Dhaka time, Asia/Dhaka\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/1a1d5b67-5375-4b3c-9086-c0f18efeb8e4/home-0.html",
+      "situation": {
+        "name": "error",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 834,
+        "height": 3110,
+        "title": "Home",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "D haka weather, right now",
+          "text": "Dhaka weather, right now",
+          "classes": "ds-h1",
+          "eid": "e27",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 394,
+            "width": 786,
+            "height": 114
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 133
+          },
+          "page": {
+            "x": 24,
+            "y": 356,
+            "width": 786,
+            "height": 221
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 7,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "error"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dhaka Weather Home About Contact Home About Contact Home About Contact",
+          "classes": "mh-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 134
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Dhaka Weather Today's weather for Dhaka, Bangladesh, in Celsius, with the next …",
+          "classes": "mf-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Next 5 days",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2643,
+            "width": 834,
+            "height": 467
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".mh-header { border-bottom: 1px solid hsl(var(--border)); background: hsl(var(-…",
+          "classes": "hm-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 3110
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 134
+          },
+          "content": {
+            "left": 24,
+            "right": 271
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Dhaka's weather isn't available right now. Please look agai…",
+          "box": {
+            "x": 0,
+            "y": 134,
+            "width": 834,
+            "height": 222
+          },
+          "content": {
+            "left": 84,
+            "right": 746
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "D haka weather, right now",
+          "box": {
+            "x": 24,
+            "y": 394,
+            "width": 786,
+            "height": 114
+          },
+          "content": {
+            "left": 24,
+            "right": 688
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2643,
+            "width": 834,
+            "height": 467
+          },
+          "content": {
+            "left": 24,
+            "right": 807
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "error",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "about",
+          "text": "About"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "about",
+          "text": "About"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "error"
+        },
+        {
+          "role": "heading",
+          "name": "Dhaka's weather isn't available right now. Please look again in a few minutes.",
+          "level": 2,
+          "depth": 1,
+          "state": "error"
+        },
+        {
+          "role": "heading",
+          "name": "D haka weather, right now",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "A toned ink drawing of clouds over Dhaka",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Heat advisory",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Afternoon showers expected",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Next 5 days",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka Weather",
+        "Home",
+        "About",
+        "Contact",
+        "Dhaka's weather isn't available right now. Please look again in a few minutes.",
+        "The forecast isn't available right now.",
+        "No. 1 · Dhaka",
+        "D",
+        "haka weather, right now",
+        "Today's weather for Dhaka, Bangladesh, in Celsius.",
+        "The forecast",
+        "31",
+        "°C",
+        "Cloudy",
+        "Dhaka, Asia/Dhaka",
+        "Feels like",
+        "36",
+        "°C",
+        "Humidity",
+        "78",
+        "%",
+        "Wind",
+        "12",
+        "km/h",
+        "Updated",
+        "3:40 pm",
+        ", Dhaka time",
+        "Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.",
+        "Announcements",
+        "Heat advisory",
+        "Until 18 May",
+        "Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.",
+        "Afternoon showers expected",
+        "Until 16 May",
+        "Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.",
+        "Next 5 days",
+        "Tomorrow and the four days that follow, highs and lows in Celsius.",
+        "Friday",
+        "16 May",
+        "Showers, heavy at times",
+        "33°",
+        "26°",
+        "Saturday",
+        "17 May",
+        "Partly cloudy",
+        "35°",
+        "27°",
+        "Sunday",
+        "18 May",
+        "Sunny",
+        "37°",
+        "28°",
+        "Monday",
+        "19 May",
+        "Cloudy",
+        "34°",
+        "26°",
+        "Tuesday",
+        "20 May",
+        "Thunderstorms in the afternoon",
+        "32°",
+        "25°",
+        "Dhaka Weather",
+        "Today's weather for Dhaka, Bangladesh, in Celsius, with the next five days and notes from the team.",
+        "Pages",
+        "Home",
+        "About",
+        "Contact",
+        "Where the weather comes from",
+        "Readings come from a weather service and are shown in Dhaka time. Temperatures are in Celsius and wind in kilometres per hour.",
+        "Every reading in Dhaka time, Asia/Dhaka"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - text: Dhaka Weather\n  - navigation \"Pages\": Home About Contact\n  - group:\n    - img\n  - separator\n  - heading \"Dhaka's weather isn't available right now. Please look again in a few minutes.\" [level=2]\n  - paragraph: The forecast isn't available right now.\n  - text: No. 1 · Dhaka\n  - heading \"haka weather, right now\" [level=1]\n  - paragraph: Today's weather for Dhaka, Bangladesh, in Celsius.\n  - text: The forecast 31\n  - superscript: °C\n  - text: Cloudy Dhaka, Asia/Dhaka Feels like 36°C Humidity 78% Wind 12km/h\n  - paragraph: Updated 3:40 pm, Dhaka time\n  - 'figure \"Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.\"':\n    - img \"A toned ink drawing of clouds over Dhaka\"\n    - text: \"Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.\"\n  - text: Announcements\n  - heading \"Heat advisory\" [level=3]\n  - text: Until 18 May\n  - paragraph: Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.\n  - heading \"Afternoon showers expected\" [level=3]\n  - text: Until 16 May\n  - paragraph: Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.\n  - text: Next 5 days\n  - heading \"Next 5 days\" [level=2]\n  - paragraph: Tomorrow and the four days that follow, highs and lows in Celsius.\n  - text: Friday 16 May Showers, heavy at times 33°26° Saturday 17 May Partly cloudy 35°27° Sunday 18 May Sunny 37°28° Monday 19 May Cloudy 34°26° Tuesday 20 May Thunderstorms in the afternoon 32°25° Dhaka Weather\n  - paragraph: Today's weather for Dhaka, Bangladesh, in Celsius, with the next five days and notes from the team.\n  - text: Pages Home About Contact Where the weather comes from\n  - paragraph: Readings come from a weather service and are shown in Dhaka time. Temperatures are in Celsius and wind in kilometres per hour.\n  - text: Every reading in Dhaka time, Asia/Dhaka\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/1a1d5b67-5375-4b3c-9086-c0f18efeb8e4/home-0.html",
+      "situation": {
+        "name": "error",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 834,
+        "height": 3110,
+        "title": "Home",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "D haka weather, right now",
+          "text": "Dhaka weather, right now",
+          "classes": "ds-h1",
+          "eid": "e27",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 394,
+            "width": 786,
+            "height": 114
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 133
+          },
+          "page": {
+            "x": 24,
+            "y": 356,
+            "width": 786,
+            "height": 221
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 7,
+          "reachable": true,
+          "how": "menu"
+        },
+        "situationsShowing": [
+          "error"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dhaka Weather Home About Contact Home About Contact Home About Contact",
+          "classes": "mh-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 134
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Dhaka Weather Today's weather for Dhaka, Bangladesh, in Celsius, with the next …",
+          "classes": "mf-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Next 5 days",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2643,
+            "width": 834,
+            "height": 467
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".mh-header { border-bottom: 1px solid hsl(var(--border)); background: hsl(var(-…",
+          "classes": "hm-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 3110
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 134
+          },
+          "content": {
+            "left": 24,
+            "right": 271
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Dhaka's weather isn't available right now. Please look agai…",
+          "box": {
+            "x": 0,
+            "y": 134,
+            "width": 834,
+            "height": 222
+          },
+          "content": {
+            "left": 84,
+            "right": 746
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "D haka weather, right now",
+          "box": {
+            "x": 24,
+            "y": 394,
+            "width": 786,
+            "height": 114
+          },
+          "content": {
+            "left": 24,
+            "right": 688
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2643,
+            "width": 834,
+            "height": 467
+          },
+          "content": {
+            "left": 24,
+            "right": 807
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "error",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "about",
+          "text": "About"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "about",
+          "text": "About"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Open the menu",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "error"
+        },
+        {
+          "role": "heading",
+          "name": "Dhaka's weather isn't available right now. Please look again in a few minutes.",
+          "level": 2,
+          "depth": 1,
+          "state": "error"
+        },
+        {
+          "role": "heading",
+          "name": "D haka weather, right now",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "A toned ink drawing of clouds over Dhaka",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Heat advisory",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Afternoon showers expected",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Next 5 days",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka Weather",
+        "Home",
+        "About",
+        "Contact",
+        "Dhaka's weather isn't available right now. Please look again in a few minutes.",
+        "The forecast isn't available right now.",
+        "No. 1 · Dhaka",
+        "D",
+        "haka weather, right now",
+        "Today's weather for Dhaka, Bangladesh, in Celsius.",
+        "The forecast",
+        "31",
+        "°C",
+        "Cloudy",
+        "Dhaka, Asia/Dhaka",
+        "Feels like",
+        "36",
+        "°C",
+        "Humidity",
+        "78",
+        "%",
+        "Wind",
+        "12",
+        "km/h",
+        "Updated",
+        "3:40 pm",
+        ", Dhaka time",
+        "Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.",
+        "Announcements",
+        "Heat advisory",
+        "Until 18 May",
+        "Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.",
+        "Afternoon showers expected",
+        "Until 16 May",
+        "Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.",
+        "Next 5 days",
+        "Tomorrow and the four days that follow, highs and lows in Celsius.",
+        "Friday",
+        "16 May",
+        "Showers, heavy at times",
+        "33°",
+        "26°",
+        "Saturday",
+        "17 May",
+        "Partly cloudy",
+        "35°",
+        "27°",
+        "Sunday",
+        "18 May",
+        "Sunny",
+        "37°",
+        "28°",
+        "Monday",
+        "19 May",
+        "Cloudy",
+        "34°",
+        "26°",
+        "Tuesday",
+        "20 May",
+        "Thunderstorms in the afternoon",
+        "32°",
+        "25°",
+        "Dhaka Weather",
+        "Today's weather for Dhaka, Bangladesh, in Celsius, with the next five days and notes from the team.",
+        "Pages",
+        "Home",
+        "About",
+        "Contact",
+        "Where the weather comes from",
+        "Readings come from a weather service and are shown in Dhaka time. Temperatures are in Celsius and wind in kilometres per hour.",
+        "Every reading in Dhaka time, Asia/Dhaka"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - text: Dhaka Weather\n  - navigation \"Pages\": Home About Contact\n  - group:\n    - img\n  - separator\n  - heading \"Dhaka's weather isn't available right now. Please look again in a few minutes.\" [level=2]\n  - paragraph: The forecast isn't available right now.\n  - text: No. 1 · Dhaka\n  - heading \"haka weather, right now\" [level=1]\n  - paragraph: Today's weather for Dhaka, Bangladesh, in Celsius.\n  - text: The forecast 31\n  - superscript: °C\n  - text: Cloudy Dhaka, Asia/Dhaka Feels like 36°C Humidity 78% Wind 12km/h\n  - paragraph: Updated 3:40 pm, Dhaka time\n  - 'figure \"Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.\"':\n    - img \"A toned ink drawing of clouds over Dhaka\"\n    - text: \"Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.\"\n  - text: Announcements\n  - heading \"Heat advisory\" [level=3]\n  - text: Until 18 May\n  - paragraph: Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.\n  - heading \"Afternoon showers expected\" [level=3]\n  - text: Until 16 May\n  - paragraph: Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.\n  - text: Next 5 days\n  - heading \"Next 5 days\" [level=2]\n  - paragraph: Tomorrow and the four days that follow, highs and lows in Celsius.\n  - text: Friday 16 May Showers, heavy at times 33°26° Saturday 17 May Partly cloudy 35°27° Sunday 18 May Sunny 37°28° Monday 19 May Cloudy 34°26° Tuesday 20 May Thunderstorms in the afternoon 32°25° Dhaka Weather\n  - paragraph: Today's weather for Dhaka, Bangladesh, in Celsius, with the next five days and notes from the team.\n  - text: Pages Home About Contact Where the weather comes from\n  - paragraph: Readings come from a weather service and are shown in Dhaka time. Temperatures are in Celsius and wind in kilometres per hour.\n  - text: Every reading in Dhaka time, Asia/Dhaka\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/1a1d5b67-5375-4b3c-9086-c0f18efeb8e4/home-0.html",
+      "situation": {
+        "name": "error",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 1280,
+        "height": 2233,
+        "title": "Home",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "D haka weather, right now",
+          "text": "Dhaka weather, right now",
+          "classes": "ds-h1",
+          "eid": "e27",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 254,
+            "y": 419,
+            "width": 922,
+            "height": 149
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 122
+          },
+          "page": {
+            "x": 104,
+            "y": 419,
+            "width": 1072,
+            "height": 251
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 7,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "error"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dhaka Weather Home About Contact Home About Contact Home About Contact",
+          "classes": "mh-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 123
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Dhaka Weather Today's weather for Dhaka, Bangladesh, in Celsius, with the next …",
+          "classes": "mf-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Next 5 days",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2005,
+            "width": 1280,
+            "height": 228
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".mh-header { border-bottom: 1px solid hsl(var(--border)); background: hsl(var(-…",
+          "classes": "hm-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 2233
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 123
+          },
+          "content": {
+            "left": 593,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Dhaka's weather isn't available right now. Please look agai…",
+          "box": {
+            "x": 0,
+            "y": 123,
+            "width": 1280,
+            "height": 297
+          },
+          "content": {
+            "left": 104,
+            "right": 1120
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "D haka weather, right now",
+          "box": {
+            "x": 254,
+            "y": 419,
+            "width": 922,
+            "height": 149
+          },
+          "content": {
+            "left": 254,
+            "right": 1119
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2005,
+            "width": 1280,
+            "height": 228
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "error",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "about",
+          "text": "About"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "about",
+          "text": "About"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "error"
+        },
+        {
+          "role": "heading",
+          "name": "Dhaka's weather isn't available right now. Please look again in a few minutes.",
+          "level": 2,
+          "depth": 1,
+          "state": "error"
+        },
+        {
+          "role": "heading",
+          "name": "D haka weather, right now",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "A toned ink drawing of clouds over Dhaka",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Heat advisory",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Afternoon showers expected",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Next 5 days",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka Weather",
+        "Home",
+        "About",
+        "Contact",
+        "Dhaka's weather isn't available right now. Please look again in a few minutes.",
+        "The forecast isn't available right now.",
+        "No. 1 · Dhaka",
+        "D",
+        "haka weather, right now",
+        "Today's weather for Dhaka, Bangladesh, in Celsius.",
+        "The forecast",
+        "31",
+        "°C",
+        "Cloudy",
+        "Dhaka, Asia/Dhaka",
+        "Feels like",
+        "36",
+        "°C",
+        "Humidity",
+        "78",
+        "%",
+        "Wind",
+        "12",
+        "km/h",
+        "Updated",
+        "3:40 pm",
+        ", Dhaka time",
+        "Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.",
+        "Announcements",
+        "Heat advisory",
+        "Until 18 May",
+        "Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.",
+        "Afternoon showers expected",
+        "Until 16 May",
+        "Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.",
+        "Next 5 days",
+        "Tomorrow and the four days that follow, highs and lows in Celsius.",
+        "Friday",
+        "16 May",
+        "Showers, heavy at times",
+        "33°",
+        "26°",
+        "Saturday",
+        "17 May",
+        "Partly cloudy",
+        "35°",
+        "27°",
+        "Sunday",
+        "18 May",
+        "Sunny",
+        "37°",
+        "28°",
+        "Monday",
+        "19 May",
+        "Cloudy",
+        "34°",
+        "26°",
+        "Tuesday",
+        "20 May",
+        "Thunderstorms in the afternoon",
+        "32°",
+        "25°",
+        "Dhaka Weather",
+        "Today's weather for Dhaka, Bangladesh, in Celsius, with the next five days and notes from the team.",
+        "Pages",
+        "Home",
+        "About",
+        "Contact",
+        "Where the weather comes from",
+        "Readings come from a weather service and are shown in Dhaka time. Temperatures are in Celsius and wind in kilometres per hour.",
+        "Every reading in Dhaka time, Asia/Dhaka"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - text: Dhaka Weather\n  - navigation \"Pages\": Home About Contact\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - separator\n  - heading \"Dhaka's weather isn't available right now. Please look again in a few minutes.\" [level=2]\n  - paragraph: The forecast isn't available right now.\n  - text: No. 1 · Dhaka\n  - heading \"haka weather, right now\" [level=1]\n  - paragraph: Today's weather for Dhaka, Bangladesh, in Celsius.\n  - text: The forecast 31\n  - superscript: °C\n  - text: Cloudy Dhaka, Asia/Dhaka Feels like 36°C Humidity 78% Wind 12km/h\n  - paragraph: Updated 3:40 pm, Dhaka time\n  - 'figure \"Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.\"':\n    - img \"A toned ink drawing of clouds over Dhaka\"\n    - text: \"Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.\"\n  - text: Announcements\n  - heading \"Heat advisory\" [level=3]\n  - text: Until 18 May\n  - paragraph: Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.\n  - heading \"Afternoon showers expected\" [level=3]\n  - text: Until 16 May\n  - paragraph: Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.\n  - text: Next 5 days\n  - heading \"Next 5 days\" [level=2]\n  - paragraph: Tomorrow and the four days that follow, highs and lows in Celsius.\n  - text: Friday 16 May Showers, heavy at times 33°26° Saturday 17 May Partly cloudy 35°27° Sunday 18 May Sunny 37°28° Monday 19 May Cloudy 34°26° Tuesday 20 May Thunderstorms in the afternoon 32°25° Dhaka Weather\n  - paragraph: Today's weather for Dhaka, Bangladesh, in Celsius, with the next five days and notes from the team.\n  - text: Pages Home About Contact Where the weather comes from\n  - paragraph: Readings come from a weather service and are shown in Dhaka time. Temperatures are in Celsius and wind in kilometres per hour.\n  - text: Every reading in Dhaka time, Asia/Dhaka\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/1a1d5b67-5375-4b3c-9086-c0f18efeb8e4/home-0.html",
+      "situation": {
+        "name": "error",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 1280,
+        "height": 2233,
+        "title": "Home",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "D haka weather, right now",
+          "text": "Dhaka weather, right now",
+          "classes": "ds-h1",
+          "eid": "e27",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 254,
+            "y": 419,
+            "width": 922,
+            "height": 149
+          },
+          "shown": true
+        },
+        "mainAction": null,
+        "columns": {
+          "bar": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 122
+          },
+          "page": {
+            "x": 104,
+            "y": 419,
+            "width": 1072,
+            "height": 251
+          },
+          "left": 0,
+          "right": 0,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 7,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "error"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 0,
+      "frame": {
+        "header": {
+          "tag": "header",
+          "role": "generic",
+          "name": "",
+          "text": "Dhaka Weather Home About Contact Home About Contact Home About Contact",
+          "classes": "mh-header",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": "header",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 123
+          },
+          "atTop": true,
+          "fullWidth": true
+        },
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Dhaka Weather Today's weather for Dhaka, Bangladesh, in Celsius, with the next …",
+          "classes": "mf-footer",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "Next 5 days",
+          "part": "footer",
+          "box": {
+            "x": 0,
+            "y": 2005,
+            "width": 1280,
+            "height": 228
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": ".mh-header { border-bottom: 1px solid hsl(var(--border)); background: hsl(var(-…",
+          "classes": "hm-root",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 2233
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "header",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 123
+          },
+          "content": {
+            "left": 593,
+            "right": 1173
+          }
+        },
+        {
+          "kind": "section",
+          "name": "Dhaka's weather isn't available right now. Please look agai…",
+          "box": {
+            "x": 0,
+            "y": 123,
+            "width": 1280,
+            "height": 297
+          },
+          "content": {
+            "left": 104,
+            "right": 1120
+          }
+        },
+        {
+          "kind": "pagehead",
+          "name": "D haka weather, right now",
+          "box": {
+            "x": 254,
+            "y": 419,
+            "width": 922,
+            "height": 149
+          },
+          "content": {
+            "left": 254,
+            "right": 1119
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 0,
+            "y": 2005,
+            "width": 1280,
+            "height": 228
+          },
+          "content": {
+            "left": 104,
+            "right": 1173
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "header"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "header"
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "error",
+          "hidden": false,
+          "replaces": null,
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "about",
+          "text": "About"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "about",
+          "text": "About"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "error"
+        },
+        {
+          "role": "heading",
+          "name": "Dhaka's weather isn't available right now. Please look again in a few minutes.",
+          "level": 2,
+          "depth": 1,
+          "state": "error"
+        },
+        {
+          "role": "heading",
+          "name": "D haka weather, right now",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "A toned ink drawing of clouds over Dhaka",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Heat advisory",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Afternoon showers expected",
+          "level": 3,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Next 5 days",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka Weather",
+        "Home",
+        "About",
+        "Contact",
+        "Dhaka's weather isn't available right now. Please look again in a few minutes.",
+        "The forecast isn't available right now.",
+        "No. 1 · Dhaka",
+        "D",
+        "haka weather, right now",
+        "Today's weather for Dhaka, Bangladesh, in Celsius.",
+        "The forecast",
+        "31",
+        "°C",
+        "Cloudy",
+        "Dhaka, Asia/Dhaka",
+        "Feels like",
+        "36",
+        "°C",
+        "Humidity",
+        "78",
+        "%",
+        "Wind",
+        "12",
+        "km/h",
+        "Updated",
+        "3:40 pm",
+        ", Dhaka time",
+        "Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.",
+        "Announcements",
+        "Heat advisory",
+        "Until 18 May",
+        "Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.",
+        "Afternoon showers expected",
+        "Until 16 May",
+        "Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.",
+        "Next 5 days",
+        "Tomorrow and the four days that follow, highs and lows in Celsius.",
+        "Friday",
+        "16 May",
+        "Showers, heavy at times",
+        "33°",
+        "26°",
+        "Saturday",
+        "17 May",
+        "Partly cloudy",
+        "35°",
+        "27°",
+        "Sunday",
+        "18 May",
+        "Sunny",
+        "37°",
+        "28°",
+        "Monday",
+        "19 May",
+        "Cloudy",
+        "34°",
+        "26°",
+        "Tuesday",
+        "20 May",
+        "Thunderstorms in the afternoon",
+        "32°",
+        "25°",
+        "Dhaka Weather",
+        "Today's weather for Dhaka, Bangladesh, in Celsius, with the next five days and notes from the team.",
+        "Pages",
+        "Home",
+        "About",
+        "Contact",
+        "Where the weather comes from",
+        "Readings come from a weather service and are shown in Dhaka time. Temperatures are in Celsius and wind in kilometres per hour.",
+        "Every reading in Dhaka time, Asia/Dhaka"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - text: Dhaka Weather\n  - navigation \"Pages\": Home About Contact\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - separator\n  - heading \"Dhaka's weather isn't available right now. Please look again in a few minutes.\" [level=2]\n  - paragraph: The forecast isn't available right now.\n  - text: No. 1 · Dhaka\n  - heading \"haka weather, right now\" [level=1]\n  - paragraph: Today's weather for Dhaka, Bangladesh, in Celsius.\n  - text: The forecast 31\n  - superscript: °C\n  - text: Cloudy Dhaka, Asia/Dhaka Feels like 36°C Humidity 78% Wind 12km/h\n  - paragraph: Updated 3:40 pm, Dhaka time\n  - 'figure \"Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.\"':\n    - img \"A toned ink drawing of clouds over Dhaka\"\n    - text: \"Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.\"\n  - text: Announcements\n  - heading \"Heat advisory\" [level=3]\n  - text: Until 18 May\n  - paragraph: Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.\n  - heading \"Afternoon showers expected\" [level=3]\n  - text: Until 16 May\n  - paragraph: Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.\n  - text: Next 5 days\n  - heading \"Next 5 days\" [level=2]\n  - paragraph: Tomorrow and the four days that follow, highs and lows in Celsius.\n  - text: Friday 16 May Showers, heavy at times 33°26° Saturday 17 May Partly cloudy 35°27° Sunday 18 May Sunny 37°28° Monday 19 May Cloudy 34°26° Tuesday 20 May Thunderstorms in the afternoon 32°25° Dhaka Weather\n  - paragraph: Today's weather for Dhaka, Bangladesh, in Celsius, with the next five days and notes from the team.\n  - text: Pages Home About Contact Where the weather comes from\n  - paragraph: Readings come from a weather service and are shown in Dhaka time. Temperatures are in Celsius and wind in kilometres per hour.\n  - text: Every reading in Dhaka time, Asia/Dhaka\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-14T13:34:39.112Z"
+}

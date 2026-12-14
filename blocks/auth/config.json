@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "cliVersion": "0.12.0",
+    "note": "Read-only snapshot written by 'blocks pull'. Editing it changes nothing; use the blocks <service> commands, then pull again.",
+    "pulledAt": "2026-12-14T13:35:53.654Z",
+    "readOnly": true,
+    "secretsRedacted": true,
+    "tenantId": "P6a08c60d33714d3b923a84bb0d74e62d",
+    "service": "auth"
+  },
+  "data": {
+    "itemId": "6a3130b3fefe3615abcc8cf1",
+    "refreshTokenValidForNumberMinutes": 30,
+    "absoluteRefreshTokenValidForNumberMinutes": 300,
+    "accessTokenValidForNumberMinutes": 7,
+    "rememberMeRefreshTokenValidForNumberMinutes": 10080,
+    "allowedGrantTypes": [],
+    "getNumberOfWrongAttemptsToLockTheAccount": 5,
+    "accountLockDurationInMinutes": 5,
+    "publicCertificatePath": "https://stblocksosrke2devchn01.blob.core.windows.net/f080a1bea04280a72149fd689d50a48c/Public/1bc1ea7c-0dfc-43c4-ba06-df6cccbd9613/9bda5929-3733-445d-8b4e-1256d24fc969/P6a08c60d33714d3b923a84bb0d74e62d.pfx",
+    "accountActivationPath": "oidc/activate/",
+    "accountVerificationPath": "verify",
+    "recoverAccountPath": "resetpassword",
+    "isOidcEnabled": true,
+    "accountActionBaseUrl": "https://dev-iam.blocksdevelopers.com",
+    "useAccountActionBaseUrlAsDefault": true,
+    "activationUrlLifetimeInMinutes": 1440,
+    "recoverAccountUrlLifetimeInMinutes": 10,
+    "logoutOnPasswordChange": true,
+    "passwordStrengthCheckerRegex": "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[\\W_])[A-Za-z\\d\\W_]{8,30}$",
+    "passwordStrengthCheckerMessage": "",
+    "passwordPolicyMinLength": 8,
+    "passwordPolicyMaxLength": 64,
+    "passwordPolicyRequireUppercase": false,
+    "passwordPolicyRequireLowercase": false,
+    "passwordPolicyRequireNumbers": false,
+    "passwordPolicyRequireSpecialChars": false,
+    "passwordPolicyMessage": "",
+    "collectPasswordOnActivation": true,
+    "defaultLanguage": null,
+    "confirmSsoSignUp": false
+  }
+}

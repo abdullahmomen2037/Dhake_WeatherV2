@@ -1,0 +1,84 @@
+{
+  "_meta": {
+    "cliVersion": "0.12.0",
+    "note": "Read-only snapshot written by 'blocks pull'. Editing it changes nothing; use the blocks <service> commands, then pull again.",
+    "pulledAt": "2026-12-14T13:35:53.654Z",
+    "readOnly": true,
+    "secretsRedacted": true,
+    "tenantId": "P6a08c60d33714d3b923a84bb0d74e62d",
+    "service": "auth"
+  },
+  "data": {
+    "oIDCClientCredentials": [
+      {
+        "clientId": "5379299e-b006-447c-b1b8-84c5fa74bc3e",
+        "redirectUris": [
+          "https://P6a08c60d33714d3b923a84bb0d74e62d-0ca8b49c-0466-4ebd-b966-de997ee4b788.slsblx.com/login/callback",
+          "https://P6a08c60d33714d3b923a84bb0d74e62d-0ca8b49c-0466-4ebd-b966-de997ee4b788.slsblx.com:5173/login/callback",
+          "https://dev-studio.blocksdevelopers.com/api/CodeApps/P6a08c60d33714d3b923a84bb0d74e62d/0ca8b49c-0466-4ebd-b966-de997ee4b788/preview/login/callback"
+        ],
+        "postLogoutRedirectUris": [],
+        "allowedScopes": [
+          "openid",
+          "profile",
+          "offline_access"
+        ],
+        "allowedResponseTypes": [
+          "code"
+        ],
+        "clientName": "Dhaka Weather",
+        "tokenEndpointAuthMethod": "none",
+        "requirePkce": true,
+        "requireConsent": false,
+        "frontChannelLogoutUri": null,
+        "backChannelLogoutUri": null,
+        "isAutoRedirect": true,
+        "externalDiscoveryEndpoint": "https://dev-iam.blocksdevelopers.com/P6a08c60d33714d3b923a84bb0d74e62d/.well-known/openid-configuration",
+        "isActive": true,
+        "loginMode": null,
+        "clientType": "public",
+        "useTokensCookie": true,
+        "requireMfa": false,
+        "allowedMfaMethods": null,
+        "isDeviceFlowClient": false,
+        "scope": "openid profile offline_access",
+        "clientDisplayName": "Dhaka Weather",
+        "registerAsIdentityProvider": true,
+        "tokenLifetimes": null,
+        "loginPolicy": null,
+        "itemId": "5379299e-b006-447c-b1b8-84c5fa74bc3e",
+        "createdDate": "2026-12-14T13:35:19.151Z",
+        "lastUpdatedDate": "2026-12-14T13:35:19.151Z",
+        "createdBy": "41bb5de7-e0b0-44ae-9263-0eec5f781d27",
+        "language": null,
+        "lastUpdatedBy": "41bb5de7-e0b0-44ae-9263-0eec5f781d27",
+        "organizationId": "default",
+        "tags": [],
+        "read": {
+          "roles": [],
+          "userIds": [
+            "41bb5de7-e0b0-44ae-9263-0eec5f781d27"
+          ],
+          "permissions": []
+        },
+        "update": {
+          "roles": [],
+          "userIds": [
+            "41bb5de7-e0b0-44ae-9263-0eec5f781d27"
+          ],
+          "permissions": []
+        },
+        "delete": {
+          "roles": [],
+          "userIds": [
+            "41bb5de7-e0b0-44ae-9263-0eec5f781d27"
+          ],
+          "permissions": []
+        }
+      }
+    ],
+    "loginPolicies": {},
+    "errors": null,
+    "isSuccess": true
+  }
+}

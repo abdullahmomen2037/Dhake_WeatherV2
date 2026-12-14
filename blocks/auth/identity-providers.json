@@ -1,0 +1,78 @@
+{
+  "_meta": {
+    "cliVersion": "0.12.0",
+    "note": "Read-only snapshot written by 'blocks pull'. Editing it changes nothing; use the blocks <service> commands, then pull again.",
+    "pulledAt": "2026-12-14T13:35:53.654Z",
+    "readOnly": true,
+    "secretsRedacted": true,
+    "tenantId": "P6a08c60d33714d3b923a84bb0d74e62d",
+    "service": "auth"
+  },
+  "data": {
+    "data": [
+      {
+        "provider": "dhaka-weather",
+        "providerType": "blocks-oidc",
+        "protocol": "oidc",
+        "displayName": "Dhaka Weather",
+        "isActive": true,
+        "clientId": "5379299e-b006-447c-b1b8-84c5fa74bc3e",
+        "issuer": "https://dev-iam.blocksdevelopers.com/P6a08c60d33714d3b923a84bb0d74e62d",
+        "authorizationUrl": "https://dev-iam.blocksdevelopers.com/api/oidc/authorize?tenant_id=P6a08c60d33714d3b923a84bb0d74e62d",
+        "tokenUrl": "https://dev-iam.blocksdevelopers.com/api/oidc/token?tenant_id=P6a08c60d33714d3b923a84bb0d74e62d",
+        "userInfoUrl": "https://dev-iam.blocksdevelopers.com/api/auth/userinfo?tenant_id=P6a08c60d33714d3b923a84bb0d74e62d",
+        "jwksUri": "https://dev-iam.blocksdevelopers.com/P6a08c60d33714d3b923a84bb0d74e62d/.well-known/jwks.json",
+        "wellKnownUrl": "https://dev-iam.blocksdevelopers.com/P6a08c60d33714d3b923a84bb0d74e62d/.well-known/openid-configuration",
+        "redirectUris": [
+          "https://P6a08c60d33714d3b923a84bb0d74e62d-0ca8b49c-0466-4ebd-b966-de997ee4b788.slsblx.com/login/callback",
+          "https://P6a08c60d33714d3b923a84bb0d74e62d-0ca8b49c-0466-4ebd-b966-de997ee4b788.slsblx.com:5173/login/callback",
+          "https://dev-studio.blocksdevelopers.com/api/CodeApps/P6a08c60d33714d3b923a84bb0d74e62d/0ca8b49c-0466-4ebd-b966-de997ee4b788/preview/login/callback"
+        ],
+        "scope": "openid profile offline_access",
+        "responseType": "code",
+        "grantTypes": [
+          "authorization_code",
+          "refresh_token"
+        ],
+        "requirePkce": true,
+        "tokenEndpointAuthMethod": "none",
+        "initialRoles": [],
+        "initialPermissions": [],
+        "icon": null,
+        "teamId": null,
+        "keyId": null,
+        "appleAudience": null,
+        "itemId": "2c2d4483-b9b9-461f-80b5-63fc83e2edbf",
+        "createdDate": "2026-12-14T13:35:19.517Z",
+        "lastUpdatedDate": "2026-12-14T13:35:19.517Z",
+        "createdBy": "41bb5de7-e0b0-44ae-9263-0eec5f781d27",
+        "language": null,
+        "lastUpdatedBy": "41bb5de7-e0b0-44ae-9263-0eec5f781d27",
+        "organizationId": "default",
+        "tags": [],
+        "read": {
+          "roles": [],
+          "userIds": [
+            "41bb5de7-e0b0-44ae-9263-0eec5f781d27"
+          ],
+          "permissions": []
+        },
+        "update": {
+          "roles": [],
+          "userIds": [
+            "41bb5de7-e0b0-44ae-9263-0eec5f781d27"
+          ],
+          "permissions": []
+        },
+        "delete": {
+          "roles": [],
+          "userIds": [
+            "41bb5de7-e0b0-44ae-9263-0eec5f781d27"
+          ],
+          "permissions": []
+        }
+      }
+    ],
+    "isSuccess": true
+  }
+}

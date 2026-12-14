@@ -1,0 +1,532 @@
+<style>
+  /* ---------- Home: "Margin" direction ---------- */
+  .hm-root {
+    background: hsl(var(--background));
+    color: hsl(var(--foreground));
+    min-height: 100vh;
+  }
+
+  /* masthead */
+  .hm-masthead {
+    padding-top: calc(24px * var(--space-scale, 1));
+    padding-bottom: 0;
+  }
+  .hm-masthead-top {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: calc(8px * var(--space-scale, 1));
+    margin-bottom: calc(24px * var(--space-scale, 1));
+  }
+  .hm-title-wrap { text-align: center; }
+  .hm-brand-name {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: clamp(28px, 5vw, 44px);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: hsl(var(--foreground));
+    display: block;
+    text-decoration: none;
+  }
+  .hm-brand-name span { color: hsl(var(--primary-text)); }
+  .hm-rule-double {
+    border: 0;
+    border-top: 1px solid hsl(var(--foreground));
+    border-bottom: 1px solid hsl(var(--foreground));
+    height: 5px;
+    margin: calc(16px * var(--space-scale, 1)) 0 0;
+    background: transparent;
+  }
+  .hm-nav {
+    display: flex;
+    justify-content: center;
+    gap: calc(32px * var(--space-scale, 1));
+    padding: calc(12px * var(--space-scale, 1)) 0;
+    font-family: var(--font-heading);
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .hm-nav a {
+    color: hsl(var(--muted-foreground));
+    text-decoration: none;
+    padding: 8px 2px;
+    border-bottom: 2px solid transparent;
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .hm-nav a:hover { color: hsl(var(--foreground)); }
+  .hm-nav a.hm-nav-active {
+    color: hsl(var(--foreground));
+    border-bottom-color: hsl(var(--primary));
+  }
+
+  /* lede */
+  .hm-lede {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: calc(32px * var(--space-scale, 1));
+    align-items: baseline;
+    padding: calc(48px * var(--space-scale, 1)) 0 calc(24px * var(--space-scale, 1));
+    border-bottom: 1px solid hsl(var(--border));
+  }
+  .hm-rubric {
+    font-family: var(--font-heading);
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: hsl(var(--primary-text));
+    white-space: nowrap;
+    padding-top: 6px;
+  }
+  .hm-lede h1 {
+    font-family: var(--font-heading);
+    font-size: clamp(40px, 7vw, 76px);
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+    font-weight: 500;
+    margin: 0;
+  }
+  .hm-lede h1 .hm-drop {
+    float: left;
+    font-size: 3.1em;
+    line-height: 0.82;
+    padding-right: 0.08em;
+    color: hsl(var(--primary-text));
+    font-weight: 600;
+  }
+  .hm-standfirst {
+    grid-column: 2;
+    font-family: var(--font-sans);
+    font-size: clamp(17px, 2vw, 19px);
+    line-height: 1.6;
+    color: hsl(var(--muted-foreground));
+    max-width: 34em;
+    margin: calc(16px * var(--space-scale, 1)) 0 0;
+  }
+
+  /* weather: the plate */
+  .hm-weather {
+    padding: calc(32px * var(--space-scale, 1)) 0 calc(32px * var(--space-scale, 1));
+    border-bottom: 1px solid hsl(var(--border));
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: calc(32px * var(--space-scale, 1));
+  }
+  .hm-weather-body { grid-column: 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: calc(48px * var(--space-scale, 1)); align-items: start; }
+  .hm-temp-block { display: flex; align-items: flex-start; gap: calc(16px * var(--space-scale, 1)); }
+  .hm-temp {
+    font-family: var(--font-heading);
+    font-size: clamp(84px, 16vw, 148px);
+    line-height: 0.82;
+    letter-spacing: -0.05em;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    display: flex;
+    align-items: flex-start;
+  }
+  .hm-temp sup {
+    font-size: 0.3em;
+    line-height: 1;
+    margin-top: 0.18em;
+    letter-spacing: 0;
+    color: hsl(var(--muted-foreground));
+  }
+  .hm-sky {
+    font-family: var(--font-heading);
+    font-size: clamp(22px, 3vw, 32px);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    font-weight: 500;
+    margin-top: 0.12em;
+  }
+  .hm-sky small {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    color: hsl(var(--muted-foreground));
+    margin-top: 6px;
+    font-weight: 400;
+  }
+
+  /* ink plate (SVG weather drawing) */
+  .hm-plate-wrap { margin: 0; }
+  .hm-plate {
+    border: 1px solid hsl(var(--border));
+    background: hsl(var(--muted));
+    aspect-ratio: 5 / 3;
+    display: block;
+    width: 100%;
+    color: hsl(var(--foreground));
+  }
+  .hm-plate-cap {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    line-height: 1.5;
+    color: hsl(var(--muted-foreground));
+    margin-top: calc(8px * var(--space-scale, 1));
+    max-width: 42ch;
+  }
+
+  .hm-facts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    border-top: 1px solid hsl(var(--foreground));
+    margin-top: calc(32px * var(--space-scale, 1));
+  }
+  .hm-fact {
+    padding: calc(16px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1)) 0 0;
+  }
+  .hm-fact + .hm-fact { border-left: 1px solid hsl(var(--border)); padding-left: calc(16px * var(--space-scale, 1)); }
+  .hm-fact-label {
+    font-family: var(--font-heading);
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+  }
+  .hm-fact-value {
+    font-family: var(--font-heading);
+    font-size: clamp(26px, 3.4vw, 36px);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+    margin-top: calc(8px * var(--space-scale, 1));
+  }
+  .hm-fact-value span { font-size: 0.5em; letter-spacing: 0; color: hsl(var(--muted-foreground)); margin-left: 2px; }
+
+  .hm-updated {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    color: hsl(var(--muted-foreground));
+    margin-top: calc(24px * var(--space-scale, 1));
+    padding-top: calc(12px * var(--space-scale, 1));
+    border-top: 1px solid hsl(var(--border));
+    font-variant-numeric: tabular-nums;
+  }
+  .hm-updated b { color: hsl(var(--foreground)); font-weight: 600; }
+
+  /* notices strip for announcements */
+  .hm-announce {
+    padding: calc(32px * var(--space-scale, 1)) 0;
+    border-bottom: 1px solid hsl(var(--border));
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: calc(32px * var(--space-scale, 1));
+  }
+  .hm-announce-body { grid-column: 2; display: flex; flex-direction: column; gap: calc(24px * var(--space-scale, 1)); }
+  .hm-note {
+    border-left: 2px solid hsl(var(--primary));
+    padding-left: calc(16px * var(--space-scale, 1));
+    max-width: 62ch;
+  }
+  .hm-note-head {
+    display: flex;
+    align-items: baseline;
+    gap: calc(12px * var(--space-scale, 1));
+    flex-wrap: wrap;
+  }
+  .hm-note h3 {
+    font-family: var(--font-heading);
+    font-size: clamp(21px, 2.6vw, 26px);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    font-weight: 600;
+    margin: 0;
+  }
+  .hm-note-when {
+    font-family: var(--font-heading);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+    white-space: nowrap;
+  }
+  .hm-note p {
+    font-family: var(--font-sans);
+    font-size: 17px;
+    line-height: 1.6;
+    color: hsl(var(--foreground));
+    margin: calc(8px * var(--space-scale, 1)) 0 0;
+  }
+
+  /* forecast */
+  .hm-forecast {
+    padding: calc(32px * var(--space-scale, 1)) 0;
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: calc(32px * var(--space-scale, 1));
+    border-bottom: 1px solid hsl(var(--border));
+  }
+  .hm-forecast-body { grid-column: 2; }
+  .hm-forecast h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 4.4vw, 44px);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    font-weight: 500;
+    margin: 0 0 calc(8px * var(--space-scale, 1));
+  }
+  .hm-forecast-sub {
+    font-family: var(--font-sans);
+    font-size: 15px;
+    color: hsl(var(--muted-foreground));
+    margin: 0 0 calc(16px * var(--space-scale, 1));
+  }
+  .hm-days { border-top: 1px solid hsl(var(--foreground)); }
+  .hm-day {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) max-content;
+    align-items: baseline;
+    gap: calc(16px * var(--space-scale, 1));
+    padding: calc(16px * var(--space-scale, 1)) 0;
+    border-bottom: 1px solid hsl(var(--border));
+  }
+  .hm-day-name {
+    font-family: var(--font-heading);
+    font-size: clamp(19px, 2.4vw, 23px);
+    letter-spacing: -0.01em;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  .hm-day-name small {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: hsl(var(--muted-foreground));
+    font-weight: 400;
+    margin-top: 3px;
+  }
+  .hm-day-sky {
+    font-family: var(--font-sans);
+    font-size: 17px;
+    line-height: 1.4;
+    color: hsl(var(--muted-foreground));
+  }
+  .hm-day-temp {
+    font-family: var(--font-heading);
+    font-size: clamp(20px, 2.6vw, 24px);
+    letter-spacing: -0.01em;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    text-align: right;
+  }
+  .hm-day-temp b { font-weight: 600; }
+  .hm-day-temp span { color: hsl(var(--muted-foreground)); margin-left: 10px; }
+
+  /* footer band */
+  .hm-foot-wrap { border-top: 1px solid transparent; }
+
+  @media (max-width: 860px) {
+    .hm-lede,
+    .hm-weather,
+    .hm-announce,
+    .hm-forecast {
+      grid-template-columns: minmax(0, 1fr);
+      gap: calc(12px * var(--space-scale, 1));
+    }
+    .hm-lede .hm-rubric,
+    .hm-weather .hm-rubric,
+    .hm-announce .hm-rubric,
+    .hm-forecast .hm-rubric { grid-column: 1; }
+    .hm-lede .hm-standfirst,
+    .hm-weather-body,
+    .hm-announce-body,
+    .hm-forecast-body { grid-column: 1; }
+    .hm-weather-body { grid-template-columns: minmax(0, 1fr); gap: calc(24px * var(--space-scale, 1)); }
+    .hm-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .hm-facts .hm-fact-value { font-size: 22px; }
+    .hm-nav { gap: calc(16px * var(--space-scale, 1)); flex-wrap: wrap; }
+    .hm-day { grid-template-columns: minmax(0, 1fr) max-content; row-gap: 6px; }
+    .hm-day-sky { grid-column: 1; }
+  }
+  @media (max-width: 420px) {
+    .hm-facts { grid-template-columns: minmax(0, 1fr); }
+    .hm-fact + .hm-fact { border-left: 0; border-top: 1px solid hsl(var(--border)); padding-left: 0; margin-top: calc(8px * var(--space-scale, 1)); }
+  }
+</style><main data-screen="home" class="hm-root" data-eid="e1">
+  <div data-part="header" data-eid="e2"></div>
+
+  <div data-eid="content">
+
+    <!-- masthead -->
+    <div class="ds-page hm-masthead" style="padding-bottom: 0" data-eid="e3">
+      <div class="hm-masthead-top" data-eid="e4">
+        <div class="ds-theme-switch ds-only-wide" role="group" aria-label="Colour mode" data-eid="e5">
+          <button class="ds-active" aria-label="Light" data-eid="e6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+          <button aria-label="Dark" data-eid="e7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+          <button aria-label="Auto" data-eid="e8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg></button>
+        </div>
+        <details class="ds-menu ds-only-narrow">
+          <summary class="ds-menu-button" aria-label="Open the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+          <div class="ds-menu-list" data-eid="e9">
+            <a data-goto="home" data-eid="e10">Home</a>
+            <a data-goto="about" data-eid="e11">About</a>
+            <a data-goto="contact" data-eid="e12">Contact</a>
+            <div class="ds-theme-switch" role="group" aria-label="Colour mode" data-eid="e13">
+              <button class="ds-active" aria-label="Light" data-eid="e14"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+              <button aria-label="Dark" data-eid="e15"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+              <button aria-label="Auto" data-eid="e16"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg></button>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <div class="hm-title-wrap" data-eid="e17">
+        <a class="hm-brand-name" data-goto="home" data-eid="e18">Dhaka<span data-eid="e19">,</span> Weather</a>
+      </div>
+      <hr class="hm-rule-double" />
+      <nav class="hm-nav" aria-label="Pages" data-eid="e20">
+        <a class="hm-nav-active" data-goto="home" aria-current="page" data-eid="e21">Home</a>
+        <a data-goto="about" data-eid="e22">About</a>
+        <a data-goto="contact" data-eid="e23">Contact</a>
+      </nav>
+    </div>
+
+    <!-- lede -->
+    <div class="ds-page hm-lede" style="padding-top: 0" data-eid="e24">
+      <div class="hm-rubric" data-eid="e25">No. 1 · Dhaka</div>
+      <div data-eid="e26">
+        <h1 class="ds-h1" data-eid="e27"><span class="hm-drop" aria-hidden="true" data-eid="e28">D</span>haka weather, right now</h1>
+        <p class="hm-standfirst" data-eid="e29">Today's weather for Dhaka, Bangladesh, in Celsius.</p>
+      </div>
+    </div>
+
+    <!-- weather plate -->
+    <div class="ds-page hm-weather" data-eid="e30">
+      <div class="hm-rubric" data-eid="e31">The forecast</div>
+      <div class="hm-weather-body" data-eid="e32">
+        <div data-eid="e33">
+          <div class="hm-temp-block" data-eid="e34">
+            <div class="hm-temp" data-sample="Today's weather.temperature" data-eid="e35">31<sup>°C</sup></div>
+            <div class="hm-sky" data-sample="Today's weather.sky" data-eid="e36">Cloudy
+              <small data-eid="e37">Dhaka, Asia/Dhaka</small>
+            </div>
+          </div>
+
+          <div class="hm-facts" data-eid="e38">
+            <div class="hm-fact" data-eid="e39">
+              <div class="hm-fact-label" data-eid="e40">Feels like</div>
+              <div class="hm-fact-value" data-sample="Today's weather.feels like" data-eid="e41">36<span data-eid="e42">°C</span></div>
+            </div>
+            <div class="hm-fact" data-eid="e43">
+              <div class="hm-fact-label" data-eid="e44">Humidity</div>
+              <div class="hm-fact-value" data-sample="Today's weather.humidity" data-eid="e45">78<span data-eid="e46">%</span></div>
+            </div>
+            <div class="hm-fact" data-eid="e47">
+              <div class="hm-fact-label" data-eid="e48">Wind</div>
+              <div class="hm-fact-value" data-sample="Today's weather.wind" data-eid="e49">12<span data-eid="e50">km/h</span></div>
+            </div>
+          </div>
+
+          <p class="hm-updated" data-eid="e51">Updated <b data-sample="Today's weather.read at">3:40 pm</b>, Dhaka time</p>
+        </div>
+
+        <figure class="hm-plate-wrap" data-eid="e52">
+          <svg class="hm-plate" viewBox="0 0 300 180" role="img" aria-label="A toned ink drawing of clouds over Dhaka">
+            <g fill="none" stroke="currentColor" stroke-width="1" opacity="0.55">
+              <circle cx="248" cy="40" r="18" />
+              <circle cx="248" cy="40" r="27" />
+            </g>
+            <g fill="none" stroke="currentColor" stroke-width="1.4">
+              <path d="M40 92c0-15 12-26 27-26 4-13 16-22 30-22 17 0 31 12 33 28 12 2 20 12 20 24H48c-5 0-8-2-8-4Z" />
+              <path d="M150 60c0-11 9-20 20-20 3-9 12-16 22-16 12 0 23 9 24 21 9 2 15 9 15 17h-81Z" />
+            </g>
+            <g fill="none" stroke="currentColor" stroke-width="1" opacity="0.5">
+              <path d="M20 140h260M20 152h260M20 164h180" />
+            </g>
+            <g stroke="currentColor" stroke-width="1.2" opacity="0.85" fill="none" stroke-linecap="square">
+              <path d="M56 118v14M66 112v20M76 116v16M86 110v22" />
+            </g>
+          </svg>
+          <figcaption class="hm-plate-cap" data-eid="e53">Fine cloud over Dhaka this afternoon, drawn in ink: a soft grey sky with a light wind.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <!-- announcements -->
+    <div class="ds-page hm-announce" data-eid="announcements">
+      <div class="hm-rubric" data-eid="e54">Announcements</div>
+      <div class="hm-announce-body" data-eid="e55">
+        <div class="hm-note" data-sample="Announcement#1" data-eid="e56">
+          <div class="hm-note-head" data-eid="e57">
+            <h3 data-sample="Announcement#1.title" data-eid="e58">Heat advisory</h3>
+            <span class="hm-note-when" data-sample="Announcement#1.dates" data-eid="e59">Until 18 May</span>
+          </div>
+          <p data-sample="Announcement#1.message" data-eid="e60">Temperatures reach the high thirties this week. Drink water, keep to the shade between noon and four, and check on older neighbours.</p>
+        </div>
+        <div class="hm-note" data-sample="Announcement#2" data-eid="e61">
+          <div class="hm-note-head" data-eid="e62">
+            <h3 data-sample="Announcement#2.title" data-eid="e63">Afternoon showers expected</h3>
+            <span class="hm-note-when" data-sample="Announcement#2.dates" data-eid="e64">Until 16 May</span>
+          </div>
+          <p data-sample="Announcement#2.message" data-eid="e65">Short, heavy showers are likely after three in the afternoon through Thursday. Carry an umbrella and allow extra time for the roads.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- forecast -->
+    <div class="ds-page hm-forecast" data-eid="forecast">
+      <div class="hm-rubric" data-eid="e66">Next 5 days</div>
+      <div class="hm-forecast-body" data-eid="e67">
+        <h2 data-eid="e68">Next 5 days</h2>
+        <p class="hm-forecast-sub" data-eid="e69">Tomorrow and the four days that follow, highs and lows in Celsius.</p>
+
+        <div class="hm-days" data-eid="e70">
+          <div class="hm-day" data-sample="Day#1" data-eid="e71">
+            <div class="hm-day-name" data-eid="e72"><span data-sample="Day#1.day" data-eid="e73">Friday</span><small data-sample="Day#1.date" data-eid="e74">16 May</small></div>
+            <div class="hm-day-sky" data-sample="Day#1.sky" data-eid="e75">Showers, heavy at times</div>
+            <div class="hm-day-temp" data-eid="e76"><b data-sample="Day#1.high">33°</b><span data-sample="Day#1.low" data-eid="e77">26°</span></div>
+          </div>
+          <div class="hm-day" data-sample="Day#2" data-eid="e78">
+            <div class="hm-day-name" data-eid="e79"><span data-sample="Day#2.day" data-eid="e80">Saturday</span><small data-sample="Day#2.date" data-eid="e81">17 May</small></div>
+            <div class="hm-day-sky" data-sample="Day#2.sky" data-eid="e82">Partly cloudy</div>
+            <div class="hm-day-temp" data-eid="e83"><b data-sample="Day#2.high">35°</b><span data-sample="Day#2.low" data-eid="e84">27°</span></div>
+          </div>
+          <div class="hm-day" data-sample="Day#3" data-eid="e85">
+            <div class="hm-day-name" data-eid="e86"><span data-sample="Day#3.day" data-eid="e87">Sunday</span><small data-sample="Day#3.date" data-eid="e88">18 May</small></div>
+            <div class="hm-day-sky" data-sample="Day#3.sky" data-eid="e89">Sunny</div>
+            <div class="hm-day-temp" data-eid="e90"><b data-sample="Day#3.high">37°</b><span data-sample="Day#3.low" data-eid="e91">28°</span></div>
+          </div>
+          <div class="hm-day" data-sample="Day#4" data-eid="e92">
+            <div class="hm-day-name" data-eid="e93"><span data-sample="Day#4.day" data-eid="e94">Monday</span><small data-sample="Day#4.date" data-eid="e95">19 May</small></div>
+            <div class="hm-day-sky" data-sample="Day#4.sky" data-eid="e96">Cloudy</div>
+            <div class="hm-day-temp" data-eid="e97"><b data-sample="Day#4.high">34°</b><span data-sample="Day#4.low" data-eid="e98">26°</span></div>
+          </div>
+          <div class="hm-day" data-sample="Day#5" data-eid="e99">
+            <div class="hm-day-name" data-eid="e100"><span data-sample="Day#5.day" data-eid="e101">Tuesday</span><small data-sample="Day#5.date" data-eid="e102">20 May</small></div>
+            <div class="hm-day-sky" data-sample="Day#5.sky" data-eid="e103">Thunderstorms in the afternoon</div>
+            <div class="hm-day-temp" data-eid="e104"><b data-sample="Day#5.high">32°</b><span data-sample="Day#5.low" data-eid="e105">25°</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hm-foot-wrap" style="padding-bottom: calc(24px * var(--space-scale, 1))" data-eid="e106"></div>
+  </div>
+
+  <!-- Situation: weather service down (WX-01 AC2 / WX-02 AC2) -->
+  <section data-state="error" hidden data-eid="e107">
+    <div class="ds-page" style="padding-top: calc(48px * var(--space-scale, 1)); padding-bottom: calc(48px * var(--space-scale, 1))" data-eid="e108">
+      <hr class="hm-rule-double" />
+      <div class="ds-row" style="margin-top: calc(24px * var(--space-scale, 1)); align-items: flex-start; gap: calc(16px * var(--space-scale, 1))" data-eid="e109">
+        <div class="ds-empty-icon" aria-hidden="true" data-eid="e110">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M12 3v10M12 17h.01"/><circle cx="12" cy="12" r="9"/></svg>
+        </div>
+        <div class="ds-stack-tight" data-eid="e111">
+          <h2 class="ds-h2" data-eid="e112">Dhaka's weather isn't available right now. Please look again in a few minutes.</h2>
+          <p class="ds-muted" data-eid="e113">The forecast isn't available right now.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div data-part="footer" data-eid="e114"></div>
+</main>

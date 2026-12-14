@@ -1,0 +1,139 @@
+{
+  "plan": 1,
+  "title": "First version",
+  "buildNow": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05"
+  ],
+  "steps": [
+    {
+      "key": "T01",
+      "title": "The site\u0027s pages and top bar",
+      "covers": [
+        "ST-01",
+        "ST-02"
+      ],
+      "redraws": null,
+      "doneWhen": "ST-01 AC1\u2013AC2 and ST-02 AC1 hold",
+      "built": false
+    },
+    {
+      "key": "T02",
+      "title": "Today\u0027s weather on Home",
+      "covers": [
+        "WX-01"
+      ],
+      "redraws": null,
+      "doneWhen": "WX-01 AC1\u2013AC2 hold",
+      "built": false
+    },
+    {
+      "key": "T03",
+      "title": "The next five days",
+      "covers": [
+        "WX-02"
+      ],
+      "redraws": null,
+      "doneWhen": "WX-02 AC1\u2013AC2 hold",
+      "built": false
+    },
+    {
+      "key": "T04",
+      "title": "Announcements on Home and the editors\u0027 area",
+      "covers": [
+        "WX-03",
+        "ED-01"
+      ],
+      "redraws": null,
+      "doneWhen": "WX-03 AC1\u2013AC3 and ED-01 AC1\u2013AC3 hold",
+      "built": false
+    },
+    {
+      "key": "T05",
+      "title": "Contact form and the messages the team reads",
+      "covers": [
+        "ST-03"
+      ],
+      "redraws": null,
+      "doneWhen": "ST-03 AC1\u2013AC3 hold",
+      "built": false
+    }
+  ],
+  "features": [
+    {
+      "key": "WX-01",
+      "name": "Today\u0027s weather in Dhaka",
+      "area": "Weather",
+      "change": "add",
+      "checks": [
+        "WX-01 AC1",
+        "WX-01 AC2"
+      ]
+    },
+    {
+      "key": "WX-02",
+      "name": "Five-day forecast",
+      "area": "Weather",
+      "change": "add",
+      "checks": [
+        "WX-02 AC1",
+        "WX-02 AC2"
+      ]
+    },
+    {
+      "key": "WX-03",
+      "name": "Announcements on Home",
+      "area": "Weather",
+      "change": "add",
+      "checks": [
+        "WX-03 AC1",
+        "WX-03 AC2",
+        "WX-03 AC3"
+      ]
+    },
+    {
+      "key": "ST-01",
+      "name": "Home page",
+      "area": "Pages",
+      "change": "add",
+      "checks": [
+        "ST-01 AC1",
+        "ST-01 AC2"
+      ]
+    },
+    {
+      "key": "ST-02",
+      "name": "About page",
+      "area": "Pages",
+      "change": "add",
+      "checks": [
+        "ST-02 AC1"
+      ]
+    },
+    {
+      "key": "ST-03",
+      "name": "Contact page and form",
+      "area": "Pages",
+      "change": "add",
+      "checks": [
+        "ST-03 AC1",
+        "ST-03 AC2",
+        "ST-03 AC3"
+      ]
+    },
+    {
+      "key": "ED-01",
+      "name": "Edit the site\u0027s content",
+      "area": "Editors\u0027 area",
+      "change": "add",
+      "checks": [
+        "ED-01 AC1",
+        "ED-01 AC2",
+        "ED-01 AC3"
+      ]
+    }
+  ]
+}
