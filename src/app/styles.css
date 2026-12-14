@@ -65,6 +65,7 @@
   --tint-border: 3 14% 21%;
   --success: 147 100% 25.3%;
   --success-foreground: 0 0% 100%;
+  --site-name: 147 100% 25.3%;
   --success-soft: 130.9 44% 90.2%;
   --success-soft-foreground: 145.5 100% 17.1%;
   --warning: 40.8 100% 45.3%;
@@ -208,6 +209,7 @@
   --tint-border: 3 14% 21%;
   --success: 140.9 60.8% 37.1%;
   --success-foreground: 7.5 36.4% 4.3%;
+  --site-name: 140.9 60.8% 37.1%;
   --success-soft: 141.3 100% 8.8%;
   --success-soft-foreground: 130.2 40.6% 80.2%;
   --warning: 40.8 100% 45.3%;

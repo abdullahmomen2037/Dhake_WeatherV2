@@ -27,11 +27,11 @@
     font-size: clamp(28px, 5vw, 44px);
     line-height: 1.05;
     letter-spacing: -0.02em;
-    color: hsl(var(--foreground));
+    color: hsl(var(--site-name));
     display: block;
     text-decoration: none;
   }
-  .hm-brand-name span { color: hsl(var(--primary-text)); }
+  .hm-brand-name span { color: hsl(var(--site-name)); }
   .hm-rule-double {
     border: 0;
     border-top: 1px solid hsl(var(--foreground));

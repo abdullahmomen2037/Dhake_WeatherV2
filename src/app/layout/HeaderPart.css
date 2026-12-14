@@ -6,7 +6,7 @@
     .mh-masthead { display: flex; align-items: flex-start; justify-content: space-between; gap: calc(16px * var(--space-scale, 1)); }
     .mh-brand-slot { flex: 1; min-width: 0; }
     .mh-switch-slot { display: flex; align-items: center; justify-content: flex-end; min-height: 32px; }
-    .mh-name { display: inline-block; font-family: var(--font-heading); font-size: clamp(28px, 5.4vw, 46px); line-height: 1.02; letter-spacing: -0.02em; font-weight: 600; color: hsl(var(--foreground)); text-decoration: none; text-align: center; padding-bottom: calc(12px * var(--space-scale, 1)); }
+    .mh-name { display: inline-block; font-family: var(--font-heading); font-size: clamp(28px, 5.4vw, 46px); line-height: 1.02; letter-spacing: -0.02em; font-weight: 600; color: hsl(var(--site-name)); text-decoration: none; text-align: center; padding-bottom: calc(12px * var(--space-scale, 1)); }
     .mh-links { display: flex; align-items: center; justify-content: center; gap: calc(28px * var(--space-scale, 1)); padding: calc(10px * var(--space-scale, 1)) 0; }
     .mh-links a { font-family: var(--font-sans); font-size: 12px; font-variant: small-caps; text-transform: lowercase; letter-spacing: 0.16em; color: hsl(var(--muted-foreground)); text-decoration: none; padding-bottom: 3px; border-bottom: 1px solid transparent; }
     .mh-links a:hover { color: hsl(var(--primary-text)); border-bottom-color: hsl(var(--primary)); }
