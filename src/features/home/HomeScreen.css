@@ -68,8 +68,10 @@
   /* lede */
   .hm-lede {
     display: grid;
-    grid-template-columns: max-content minmax(0, 1fr);
-    gap: calc(32px * var(--space-scale, 1));
+    grid-template-columns: minmax(0, 1fr);
+    gap: calc(12px * var(--space-scale, 1));
+    justify-items: center;
+    text-align: center;
     align-items: baseline;
     padding: calc(48px * var(--space-scale, 1)) 0 calc(24px * var(--space-scale, 1));
     border-bottom: 1px solid hsl(var(--border));
@@ -102,13 +104,13 @@
     font-weight: 600;
   }
   .hm-standfirst {
-    grid-column: 2;
+    grid-column: 1;
     font-family: var(--font-sans);
     font-size: clamp(17px, 2vw, 19px);
     line-height: 1.6;
     color: hsl(var(--muted-foreground));
     max-width: 34em;
-    margin: calc(16px * var(--space-scale, 1)) 0 0;
+    margin: calc(16px * var(--space-scale, 1)) auto 0;
   }
 
   /* weather: the plate */
@@ -116,11 +118,16 @@
     padding: calc(32px * var(--space-scale, 1)) 0 calc(32px * var(--space-scale, 1));
     border-bottom: 1px solid hsl(var(--border));
     display: grid;
-    grid-template-columns: max-content minmax(0, 1fr);
-    gap: calc(32px * var(--space-scale, 1));
+    grid-template-columns: minmax(0, 1fr);
+    gap: calc(12px * var(--space-scale, 1));
+    justify-items: center;
+    text-align: center;
   }
-  .hm-weather-body { grid-column: 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: calc(48px * var(--space-scale, 1)); align-items: start; }
-  .hm-temp-block { display: flex; align-items: flex-start; gap: calc(16px * var(--space-scale, 1)); }
+  .hm-weather-body { grid-column: 1; width: 100%; max-width: 880px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: calc(48px * var(--space-scale, 1)); align-items: start; text-align: center; }
+  .hm-weather-body .hm-fact { padding: calc(16px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1)) 0; text-align: center; }
+  .hm-weather-body .hm-facts { justify-content: center; }
+  .hm-plate-cap { margin-left: auto; margin-right: auto; }
+  .hm-temp-block { display: flex; align-items: flex-start; justify-content: center; gap: calc(16px * var(--space-scale, 1)); }
   .hm-temp {
     font-family: var(--font-heading);
     font-size: clamp(84px, 16vw, 148px);
@@ -220,18 +227,20 @@
     padding: calc(32px * var(--space-scale, 1)) 0;
     border-bottom: 1px solid hsl(var(--border));
     display: grid;
-    grid-template-columns: max-content minmax(0, 1fr);
-    gap: calc(32px * var(--space-scale, 1));
+    grid-template-columns: minmax(0, 1fr);
+    gap: calc(12px * var(--space-scale, 1));
+    justify-items: center;
+    text-align: center;
   }
-  .hm-announce-body { grid-column: 2; display: flex; flex-direction: column; gap: calc(24px * var(--space-scale, 1)); }
+  .hm-announce-body { grid-column: 1; width: 100%; display: flex; flex-direction: column; align-items: center; gap: calc(24px * var(--space-scale, 1)); }
   .hm-note {
-    border-left: 2px solid hsl(var(--primary));
-    padding-left: calc(16px * var(--space-scale, 1));
     max-width: 62ch;
+    text-align: center;
   }
   .hm-note-head {
     display: flex;
     align-items: baseline;
+    justify-content: center;
     gap: calc(12px * var(--space-scale, 1));
     flex-wrap: wrap;
   }

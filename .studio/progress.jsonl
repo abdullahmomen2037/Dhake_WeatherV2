@@ -1,0 +1,3 @@
+{"type":"step_started","step":"T10"}
+{"type":"check_verified","check":"T10 AC1","by":"ran","how":"Built the app and ran the built stylesheet through jsdom on the Home markup: lede text-align=center, weather text-align=center, announce text-align=center, justify-items=center; printed RESULT: all centered."}
+{"type":"step_done","step":"T10"}
