@@ -1,12 +1,9 @@
-# Blocks usage, this run (T05)
+# Blocks usage, this run (T07)
 
-## ST-03: Contact page and form
-- **Blocks work**:
-  - records: `ContactMessage` keeps each message a visitor sends (name, email, message, sentAt).
-  - records access: read Custom (Editor), write Public (visitors add one), edit Custom (Editor), delete Custom (Editor); the record is kept once and never changed.
-  - roles: the project's Editor role (already exists) gates the read and delete rules and the editors' Messages tab.
-- **The plan left out**: nothing new beyond the record type, already pushed by an earlier run. No mail goes to the visitor.
-- **Skills**: `blocks-data-gateway-configuration` (record type and access rules), `blocks-data-gateway-crud` (create from the visitor, list and delete for editors), `blocks-iam-access-control` (Editor role).
+## ST-01: Green site name (colour of "No. 1 · Dhaka")
+- **Blocks work**: none. This changes one text's colour in the app's own stylesheet; no records, roles, function, proxy, workflow, secret, mail, files or languages are involved.
+- **The plan left out**: nothing.
+- **Skills**: none (plain UI, a colour-only change using the app's existing design tokens).
 
 ## Design
-- No Contact screen was drawn. The page follows the About screen's Margin structure and the kit's tokens; the Messages tab follows the editors' area's list styling.
+- ". No. 1 · Dhaka" is the issue line (rubric) in the Home masthead. It uses the `--site-name` token, which is the green already applied to the site name, in both light and dark modes.

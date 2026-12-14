@@ -124,7 +124,7 @@ export function HomeScreen({ situation = "normal", onNavigate }: HomeScreenProps
             </div>
           ) : null}
           <div className="ds-page hm-lede" style={{ paddingTop: "0" }}>
-            <div className="hm-rubric">{t("home.issue")}</div>
+            <div className="hm-rubric hm-issue">{t("home.issue")}</div>
             <div>
               <h1 className="ds-h1"><span className="hm-drop" aria-hidden="true">D</span>{t("home.headline")}</h1>
               <p className="hm-standfirst">{t("home.standfirst")}</p>

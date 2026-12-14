@@ -83,6 +83,7 @@
     white-space: nowrap;
     padding-top: 6px;
   }
+  .hm-issue { color: hsl(var(--site-name)); }
   .hm-lede h1 {
     font-family: var(--font-heading);
     font-size: clamp(40px, 7vw, 76px);
