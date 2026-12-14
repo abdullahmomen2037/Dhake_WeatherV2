@@ -22,3 +22,9 @@ Every line is a step of this build. `[x]` marks one that is built and whose buil
 - [x] Read today's weather on Home through the proxy (no skill)
 - [x] Show the weather-unavailable message when the reading fails (no skill)
 - [x] Check and build app
+
+## T03 The next five days
+- [x] Build the five-day forecast read through the proxy (no skill, proxy blocked on owner key)
+- [x] Show the forecast error message when the reading fails (no skill)
+- [x] Push the app's English words (`blocks-localization-configuration`)
+- [x] Check and build app

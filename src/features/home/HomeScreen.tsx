@@ -8,6 +8,7 @@ import { FooterPart } from "../../app/layout/FooterPart";
 import { HeaderPart } from "../../app/layout/HeaderPart";
 import { useT } from "../../lib/i18n/LocalizationProvider";
 import { dhakaTime, useTodayWeatherState } from "./useTodayWeather";
+import { useFiveDayForecastState } from "./useFiveDayForecast";
 import "./HomeScreen.css";
 
 /** The situations the design shows: the screen as it usually is, then each one drawn. Show the one the real data or request is in. */
@@ -58,6 +59,7 @@ export function HomeScreen({ situation = "normal", onNavigate }: HomeScreenProps
   // A reading the visitor cannot get is shown as the agreed unavailable message.
   const error = situation === "error" || weather.state === "unavailable";
   const reading = weather.state === "ready" ? weather.reading : undefined;
+  const forecast = useFiveDayForecastState();
 
   return (
     <div className="studio-screen-home" style={{ display: "contents" }}>
@@ -186,7 +188,19 @@ export function HomeScreen({ situation = "normal", onNavigate }: HomeScreenProps
             <div className="hm-forecast-body">
               <h2>{t("home.forecast.title")}</h2>
               <p className="hm-forecast-sub">{t("home.forecast.sub")}</p>
-              <div className="hm-days" />
+              {forecast.state === "ready" ? (
+                <div className="hm-days">
+                  {forecast.days.map((day) => (
+                    <div key={`${day.day}-${day.date}`} className="hm-day">
+                      <div className="hm-day-name"><span>{day.day}</span><small>{day.date}</small></div>
+                      <div className="hm-day-sky">{day.sky}</div>
+                      <div className="hm-day-temp"><b>{day.high}{t("weather.unitTemp")}</b><span>{day.low}{t("weather.unitTemp")}</span></div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <p className="hm-forecast-sub" data-state="error">{t("weather.forecastUnavailable")}</p>
+              )}
             </div>
           </div>
           <div className="hm-foot-wrap" style={{ paddingBottom: "calc(24px * var(--space-scale, 1))" }} />
