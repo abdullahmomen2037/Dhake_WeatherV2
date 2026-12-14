@@ -83,6 +83,7 @@
     white-space: nowrap;
     padding-top: 6px;
   }
+  .hm-rubric-forecast { color: hsl(var(--info)); }
   .hm-issue { color: hsl(var(--site-name)); }
   .hm-lede h1 {
     font-family: var(--font-heading);

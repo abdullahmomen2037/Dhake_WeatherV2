@@ -131,7 +131,7 @@ export function HomeScreen({ situation = "normal", onNavigate }: HomeScreenProps
             </div>
           </div>
           <div className="ds-page hm-weather">
-            <div className="hm-rubric">{t("home.rubric.forecast")}</div>
+            <div className="hm-rubric hm-rubric-forecast">{t("home.rubric.forecast")}</div>
             <div className="hm-weather-body">
               <div>
                 <div className="hm-temp-block">
