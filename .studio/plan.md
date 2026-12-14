@@ -1,11 +1,11 @@
-# Plan 3 · Green site name
+# Plan 4 · Blue Celsius symbol
 
-The site name "No. 1 · Dhaka" in the top bar shows in green instead of the default dark text, on every page. Nothing else on the site changes.
+The °C mark beside Dhaka's temperature changes colour: from the current text colour to blue, on Home.
 
 **Build steps**
-- [ ] **T07 Green site name** — "No. 1 · Dhaka" text color should be green Done when The app does what the owner asked: "No. 1 · Dhaka" text color should be green
+- [ ] **T08 Blue Celsius symbol** — "D Celsius" color should be blue Done when The app does what the owner asked: "D Celsius" color should be blue
 
-Build now: T07
+Build now: T08
 
 ## The project
 

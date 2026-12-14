@@ -1,4 +1,0 @@
-{"type":"step_started","step":"T07"}
-{"type":"feature_started","feature":"ST-01"}
-{"type":"check_verified","check":"T07 AC1","by":"ran","how":"Built bundle dist CSS has .hm-issue{color:hsl(var(--site-name))}; both --site-name tokens (147, 140.9 hue) are green; a jsdom script read the real dist CSS and printed PASS"}
-{"type":"step_done","step":"T07"}
