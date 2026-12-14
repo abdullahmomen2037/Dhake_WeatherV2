@@ -41,7 +41,7 @@ Every line is a step of this build. `[x]` marks one that is built and whose buil
 - [x] Check and build app
 
 ## T05 Contact form and the messages the team reads
-- [ ] Create and secure the ContactMessage schema (`blocks-data-gateway-configuration`)
+- [x] Create and secure the ContactMessage schema (`blocks-data-gateway-configuration`)
 - [ ] Build the Contact page with its form (no skill)
 - [ ] Send a visitor message through the proxy-free SDK call (no skill)
 - [ ] Read and remove messages in the editors' area (`blocks-data-gateway-crud`)

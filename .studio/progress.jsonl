@@ -22,3 +22,4 @@
 {"type":"step_done","step":"T04"}
 {"type":"step_started","step":"T05"}
 {"type":"feature_started","feature":"ST-03"}
+{"type":"schema","name":"ContactMessage","what":"created"}
