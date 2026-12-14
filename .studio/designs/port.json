@@ -3,18 +3,6 @@
   "ported": [
     {
       "kind": "part",
-      "key": "header",
-      "name": "Site header",
-      "component": "HeaderPart",
-      "files": [
-        "src/app/layout/HeaderPart.tsx",
-        "src/app/layout/HeaderPart.css"
-      ],
-      "situations": [],
-      "parts": []
-    },
-    {
-      "kind": "part",
       "key": "footer",
       "name": "Site footer",
       "component": "FooterPart",
@@ -24,25 +12,21 @@
       ],
       "situations": [],
       "parts": []
+    }
+  ],
+  "notPorted": [
+    {
+      "kind": "part",
+      "key": "header",
+      "name": "Site header",
+      "reason": "the app has a file of its own at src/app/layout/HeaderPart.tsx"
     },
     {
       "kind": "screen",
       "key": "home",
       "name": "Home",
-      "component": "HomeScreen",
-      "files": [
-        "src/features/home/HomeScreen.tsx",
-        "src/features/home/HomeScreen.css"
-      ],
-      "situations": [
-        "error"
-      ],
-      "parts": [
-        "header",
-        "footer"
-      ]
+      "reason": "its shared part header is a file of the app's own at src/app/layout/HeaderPart.tsx"
     }
   ],
-  "notPorted": [],
-  "checkedWith": "starter"
+  "checkedWith": "app"
 }

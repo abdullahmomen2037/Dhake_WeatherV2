@@ -2,8 +2,6 @@
   "plan": 1,
   "title": "First version",
   "buildNow": [
-    "T01",
-    "T02",
     "T03",
     "T04",
     "T05"
@@ -18,7 +16,7 @@
       ],
       "redraws": null,
       "doneWhen": "ST-01 AC1\u2013AC2 and ST-02 AC1 hold",
-      "built": false
+      "built": true
     },
     {
       "key": "T02",
@@ -28,7 +26,7 @@
       ],
       "redraws": null,
       "doneWhen": "WX-01 AC1\u2013AC2 hold",
-      "built": false
+      "built": true
     },
     {
       "key": "T03",
@@ -64,16 +62,6 @@
   ],
   "features": [
     {
-      "key": "WX-01",
-      "name": "Today\u0027s weather in Dhaka",
-      "area": "Weather",
-      "change": "add",
-      "checks": [
-        "WX-01 AC1",
-        "WX-01 AC2"
-      ]
-    },
-    {
       "key": "WX-02",
       "name": "Five-day forecast",
       "area": "Weather",
@@ -92,25 +80,6 @@
         "WX-03 AC1",
         "WX-03 AC2",
         "WX-03 AC3"
-      ]
-    },
-    {
-      "key": "ST-01",
-      "name": "Home page",
-      "area": "Pages",
-      "change": "add",
-      "checks": [
-        "ST-01 AC1",
-        "ST-01 AC2"
-      ]
-    },
-    {
-      "key": "ST-02",
-      "name": "About page",
-      "area": "Pages",
-      "change": "add",
-      "checks": [
-        "ST-02 AC1"
       ]
     },
     {

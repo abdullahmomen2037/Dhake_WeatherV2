@@ -41,16 +41,11 @@ A small site that tells a visitor what Dhaka's weather is right now, what the ne
 - The site is in English.
 
 **What it must do**: each is checked when it is built.
-- WX-01 AC1: When a visitor opens **Home**, they see the temperature in °C as the biggest number on the page, the sky word under it, and a line starting "Updated" and ending "Dhaka time".
-- WX-01 AC2: When the weather service does not answer as a visitor opens **Home**, they see "Dhaka's weather isn't available right now. Please look again in a few minutes."
 - WX-02 AC1: When a visitor opens **Home**, they see the heading **Next 5 days** and five rows, the first one named tomorrow's day.
 - WX-02 AC2: When the forecast does not answer as a visitor opens **Home**, they see "The forecast isn't available right now."
 - WX-03 AC1: When an editor saves an announcement titled "Heat advisory" with today between **Starts on** and **Ends on**, a visitor opening **Home** sees "Heat advisory" above **Next 5 days**.
 - WX-03 AC2: When an editor opens **Announcements** with none saved, they see "No announcements yet. Add the first one."
 - WX-03 AC3: When an editor turns **Published** off on a running announcement and saves, a visitor opening **Home** no longer sees it.
-- ST-01 AC1: When a visitor opens the site's address, they land on **Home** and see the headline "Dhaka weather, right now".
-- ST-01 AC2: When a visitor taps **About** in the top bar, the About page opens.
-- ST-02 AC1: When a visitor taps **About**, they see the heading **About** and the line "Dhaka weather, in plain words, updated all day."
 - ST-03 AC1: When a visitor fills **Your name** with "Rahim", **Email** with "rahim@example.com" and **Message** with "Is the site free?", then taps **Send** on **Contact**, they see "Thanks, your message is with the team."
 - ST-03 AC2: When a visitor taps **Send** on **Contact** with **Message** empty, they see "Please fill in your name, email and message."
 - ST-03 AC3: When an editor opens **Messages** at /editor after a visitor sent "Is the site free?", they see that message with the name "Rahim" and the email "rahim@example.com".
@@ -59,18 +54,12 @@ A small site that tells a visitor what Dhaka's weather is right now, what the ne
 - ED-01 AC3: When an editor taps **Sign out** in /editor, they return to the sign-in page and /editor no longer opens.
 
 **What this plan does**
-- Adds WX-01 Today's weather in Dhaka
 - Adds WX-02 Five-day forecast
 - Adds WX-03 Announcements on Home
-- Adds ST-01 Home page
-- Adds ST-02 About page
 - Adds ST-03 Contact page and form
 - Adds ED-01 Edit the site's content
 
 **Built with (Blocks)**: what the plan says each feature uses and why. `.studio/blocks-usage.md` starts from these lines: keep each, and add what a feature needs that they miss.
-- WX-01 Today's weather in Dhaka
-  - proxies: Fetches Dhaka's weather right now from the weather service. Needs from the owner: Your account and API key for the weather service.
-  - secrets: Keeps your weather service key out of the site. Needs from the owner: The API key for the weather service.
 - WX-02 Five-day forecast
   - proxies: Fetches Dhaka's five-day forecast from the weather service. Needs from the owner: Your account and API key for the weather service.
   - secrets: Keeps your weather service key out of the site. Needs from the owner: The API key for the weather service.
@@ -87,17 +76,21 @@ A small site that tells a visitor what Dhaka's weather is right now, what the ne
   - records: Holds the announcements and the messages the team works with here.
 
 **Only the owner can supply**: build the rest, and name what is still missing in your summary.
-- WX-01 (proxies): Your account and API key for the weather service.
-- WX-01 (secrets): The API key for the weather service.
 - WX-02 (proxies): Your account and API key for the weather service.
 - WX-02 (secrets): The API key for the weather service.
 - ED-01 (email): The project's email set up once, so invitations reach your editors.
 
 **Build steps**
-- [ ] **T01 The site's pages and top bar** — Covers ST-01 (Home page), ST-02 (About page). Done when ST-01 AC1–AC2 and ST-02 AC1 hold
-- [ ] **T02 Today's weather on Home** — Covers WX-01 (Today's weather in Dhaka). Done when WX-01 AC1–AC2 hold
+- [x] **T01 The site's pages and top bar** — Covers ST-01 (Home page), ST-02 (About page). Done when ST-01 AC1–AC2 and ST-02 AC1 hold
+- [x] **T02 Today's weather on Home** — Covers WX-01 (Today's weather in Dhaka). Done when WX-01 AC1–AC2 hold
 - [ ] **T03 The next five days** — Covers WX-02 (Five-day forecast). Done when WX-02 AC1–AC2 hold
 - [ ] **T04 Announcements on Home and the editors' area** — Covers WX-03 (Announcements on Home), ED-01 (Edit the site's content). Done when WX-03 AC1–AC3 and ED-01 AC1–AC3 hold
 - [ ] **T05 Contact form and the messages the team reads** — Covers ST-03 (Contact page and form). Done when ST-03 AC1–AC3 hold
 
-This run builds T01, T02, T03, T04, T05, one step at a time: Studio gives you each step when the one before it is done.
+This run builds T03, T04, T05, one step at a time: Studio gives you each step when the one before it is done.
+
+## The project
+
+This app is one of 1 in this project; they share sign-in, roles, record types (Data schemas), files and translations.
+
+Roles in the project: System User. Reuse them by name; don't create a second Organiser or an Admin beside an Administrator.

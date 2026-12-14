@@ -24,8 +24,7 @@ export function CallbackPage({ onNavigate }: { onNavigate: (path: string) => voi
 
       // Let the session check settle before leaving, so the target route
       // sees the real status instead of a stale "loading" or "unauthenticated".
-      await refresh();
-      onNavigate(result.returnTo);
+      await void refresh().then(() => onNavigate(result.returnTo));
     })();
   }, [onNavigate, refresh, t]);
 
