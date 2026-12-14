@@ -28,3 +28,14 @@ Every line is a step of this build. `[x]` marks one that is built and whose buil
 - [x] Show the forecast error message when the reading fails (no skill)
 - [x] Push the app's English words (`blocks-localization-configuration`)
 - [x] Check and build app
+
+## T04 Announcements on Home and the editors' area
+- [x] Create and secure the Announcement schema (`blocks-data-gateway-configuration`)
+- [x] Read running announcements on Home (`blocks-data-gateway-crud`)
+- [x] Build the /editor shell behind sign-in and the Editor role (`blocks-iam-access-control`)
+- [x] List, add, edit, hide and remove announcements (`blocks-data-gateway-crud`)
+- [x] Guard /editor path and sign-in return (`blocks-iam-access-control`)
+- [x] Show the not-allowed page for people without the role (`blocks-iam-access-control`)
+- [x] Show the Messages tab empty state (`blocks-data-gateway-crud`)
+- [x] Push the app's English words (`blocks-localization-configuration`)
+- [x] Check and build app

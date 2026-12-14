@@ -2,7 +2,7 @@
   "_meta": {
     "cliVersion": "0.12.0",
     "note": "Read-only snapshot written by 'blocks pull'. Editing it changes nothing; use the blocks <service> commands, then pull again.",
-    "pulledAt": "2026-12-14T13:35:53.654Z",
+    "pulledAt": "2026-12-14T14:08:23.898Z",
     "readOnly": true,
     "secretsRedacted": true,
     "tenantId": "P6a08c60d33714d3b923a84bb0d74e62d",
@@ -27,6 +27,46 @@
       "lastUpdatedBy": "41bb5de7-e0b0-44ae-9263-0eec5f781d27",
       "organizationId": "default",
       "tags": []
+    },
+    {
+      "name": "Editor",
+      "slug": "editor",
+      "ancestorRoleSlugs": [],
+      "parentRoleSlug": null,
+      "canCreateOwn": false,
+      "description": "The site's editors: post announcements and read messages",
+      "count": 0,
+      "createdFromDefault": false,
+      "isArchived": false,
+      "itemId": "cee13ccb-b2ac-4eab-9a7b-b74419ebbf03",
+      "createdDate": "2026-12-14T13:36:21.859Z",
+      "lastUpdatedDate": "2026-12-14T13:36:21.859Z",
+      "createdBy": "41bb5de7-e0b0-44ae-9263-0eec5f781d27",
+      "language": null,
+      "lastUpdatedBy": "41bb5de7-e0b0-44ae-9263-0eec5f781d27",
+      "organizationId": "default",
+      "tags": [],
+      "read": {
+        "roles": [],
+        "userIds": [
+          "41bb5de7-e0b0-44ae-9263-0eec5f781d27"
+        ],
+        "permissions": []
+      },
+      "update": {
+        "roles": [],
+        "userIds": [
+          "41bb5de7-e0b0-44ae-9263-0eec5f781d27"
+        ],
+        "permissions": []
+      },
+      "delete": {
+        "roles": [],
+        "userIds": [
+          "41bb5de7-e0b0-44ae-9263-0eec5f781d27"
+        ],
+        "permissions": []
+      }
     }
   ]
 }

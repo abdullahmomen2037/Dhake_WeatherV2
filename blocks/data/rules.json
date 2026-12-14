@@ -1,3 +1,61 @@
 {
-  "policies": []
+  "security": [
+    { "schemaName": "Announcement", "operation": 0, "policyType": 0, "accessLevel": 2, "fieldNames": [] },
+    { "schemaName": "Announcement", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Announcement", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
+    { "schemaName": "Announcement", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] }
+  ],
+  "policies": [
+    {
+      "schemaName": "Announcement",
+      "policyName": "editor-write",
+      "policyDescription": "Editors add announcements",
+      "policyType": 0,
+      "operation": 1,
+      "fieldNames": [],
+      "priority": 0,
+      "isAllowPolicy": true,
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+        ],
+        "nestedGroups": []
+      }
+    },
+    {
+      "schemaName": "Announcement",
+      "policyName": "editor-edit",
+      "policyDescription": "Editors change announcements",
+      "policyType": 0,
+      "operation": 2,
+      "fieldNames": [],
+      "priority": 0,
+      "isAllowPolicy": true,
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+        ],
+        "nestedGroups": []
+      }
+    },
+    {
+      "schemaName": "Announcement",
+      "policyName": "editor-delete",
+      "policyDescription": "Editors remove announcements",
+      "policyType": 0,
+      "operation": 3,
+      "fieldNames": [],
+      "priority": 0,
+      "isAllowPolicy": true,
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+        ],
+        "nestedGroups": []
+      }
+    }
+  ]
 }

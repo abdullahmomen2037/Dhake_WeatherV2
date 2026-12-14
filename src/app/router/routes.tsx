@@ -5,6 +5,8 @@ import { LoginPage } from "../../features/auth/LoginPage";
 import { NotFoundPage } from "../../features/auth/NotFoundPage";
 import { HomeScreen } from "../../features/home/HomeScreen";
 import { AboutScreen } from "../../features/about/AboutScreen";
+import { EditorScreen } from "../../features/editor/EditorScreen";
+import { RequireEditor } from "./editorGuard";
 
 const visitorRoutes = {
   "/": HomeScreen,
@@ -46,6 +48,14 @@ export function AppRouter() {
       <RedirectIfAuthenticated onNavigate={navigate}>
         <LoginPage returnTo={returnTo} />
       </RedirectIfAuthenticated>
+    );
+  }
+
+  if (path === "/editor" || path.startsWith("/editor/")) {
+    return (
+      <RequireEditor currentPath={path} onNavigate={navigate}>
+        <EditorScreen onNavigate={navigate} />
+      </RequireEditor>
     );
   }
 

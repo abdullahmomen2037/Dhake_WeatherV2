@@ -9,6 +9,7 @@ import { HeaderPart } from "../../app/layout/HeaderPart";
 import { useT } from "../../lib/i18n/LocalizationProvider";
 import { dhakaTime, useTodayWeatherState } from "./useTodayWeather";
 import { useFiveDayForecastState } from "./useFiveDayForecast";
+import { runningFromAnswer, untilLine, useAnnouncements } from "../announcements/announcementsApi";
 import "./HomeScreen.css";
 
 /** The situations the design shows: the screen as it usually is, then each one drawn. Show the one the real data or request is in. */
@@ -60,6 +61,12 @@ export function HomeScreen({ situation = "normal", onNavigate }: HomeScreenProps
   const error = situation === "error" || weather.state === "unavailable";
   const reading = weather.state === "ready" ? weather.reading : undefined;
   const forecast = useFiveDayForecastState();
+  const announcementsQuery = useAnnouncements();
+  const announcements = runningFromAnswer(
+    announcementsQuery.data,
+    announcementsQuery.isError || (!announcementsQuery.isLoading && !announcementsQuery.data),
+    new Date()
+  );
 
   return (
     <div className="studio-screen-home" style={{ display: "contents" }}>
@@ -179,10 +186,22 @@ export function HomeScreen({ situation = "normal", onNavigate }: HomeScreenProps
               </figure>
             </div>
           </div>
-          <div className="ds-page hm-announce">
-            <div className="hm-rubric">{t("announce.rubric")}</div>
-            <div className="hm-announce-body" />
-          </div>
+          {announcements.state === "ready" && announcements.items.length > 0 ? (
+            <div className="ds-page hm-announce">
+              <div className="hm-rubric">{t("announce.rubric")}</div>
+              <div className="hm-announce-body">
+                {announcements.items.map((note, index) => (
+                  <div key={note.itemId ?? index} className="hm-note">
+                    <div className="hm-note-head">
+                      <h3>{note.title}</h3>
+                      {note.endsOn ? <span className="hm-note-when">{t("announce.until")} {untilLine(note.endsOn)}</span> : null}
+                    </div>
+                    <p>{note.message}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ) : null}
           <div className="ds-page hm-forecast">
             <div className="hm-rubric">{t("home.forecast.title")}</div>
             <div className="hm-forecast-body">

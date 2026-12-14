@@ -74,7 +74,31 @@ export const defaultDictionary = {
   "common.cancel": "Cancel",
   "common.delete": "Delete",
   "common.loading": "Loading",
-  "common.error": "Something went wrong"
+  "common.error": "Something went wrong",
+
+  "announce.until": "Until",
+
+  "editor.areaName": "Editors",
+  "editor.notAllowed": "This area is for the site's editors.",
+  "editor.accessFailed": "We couldn't check your access just now. Please try again.",
+  "editor.announcements": "Announcements",
+  "editor.messages": "Messages",
+  "editor.messagesEmpty": "No messages yet.",
+  "editor.new": "New announcement",
+  "editor.edit": "Edit",
+  "editor.remove": "Remove",
+  "editor.empty": "No announcements yet. Add the first one.",
+  "editor.saved": "Announcement saved.",
+  "editor.saveFailed": "The announcement could not be saved. Please try again.",
+  "editor.removeFailed": "The announcement could not be removed. Please try again.",
+  "editor.announcementsFailed": "The announcements couldn't be loaded just now. Please try again.",
+  "editor.publishedOn": "Published",
+  "editor.publishedOff": "Hidden",
+  "editor.field.title": "Title",
+  "editor.field.message": "Message",
+  "editor.field.startsOn": "Starts on",
+  "editor.field.endsOn": "Ends on",
+  "editor.field.published": "Published"
 } as const;
 
 export type TranslationKey = keyof typeof defaultDictionary;
