@@ -1,11 +1,11 @@
-# Plan 2 · Green site name
+# Plan 3 · Green site name
 
-The site name "No. 1 · Dhaka" in the top bar and headline turns green. Everything else on the site keeps its current colours.
+The site name "No. 1 · Dhaka" in the top bar shows in green instead of the default dark text, on every page. Nothing else on the site changes.
 
 **Build steps**
-- [ ] **T06 Green site name** — "No. 1 · Dhaka" should be green color Done when The app does what the owner asked: "No. 1 · Dhaka" should be green color
+- [ ] **T07 Green site name** — "No. 1 · Dhaka" text color should be green Done when The app does what the owner asked: "No. 1 · Dhaka" text color should be green
 
-Build now: T06
+Build now: T07
 
 ## The project
 

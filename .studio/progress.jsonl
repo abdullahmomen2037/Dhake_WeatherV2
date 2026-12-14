@@ -1,3 +1,0 @@
-{"type":"step_started","step":"T06"}
-{"type":"check_verified","check":"T06 AC1","by":"ran","how":"npm run build passed; built CSS shows .hm-brand-name and .mh-name use hsl(var(--site-name)), the green token, for \"No. 1 · Dhaka\" in the headline and the top bar name"}
-{"type":"step_done","step":"T06"}

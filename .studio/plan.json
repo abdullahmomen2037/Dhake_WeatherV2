@@ -1,16 +1,16 @@
 {
-  "plan": 2,
+  "plan": 3,
   "title": "Green site name",
   "buildNow": [
-    "T06"
+    "T07"
   ],
   "steps": [
     {
-      "key": "T06",
+      "key": "T07",
       "title": "Green site name",
       "covers": [],
       "redraws": null,
-      "doneWhen": "The app does what the owner asked: \u0022No. 1 \u00B7 Dhaka\u0022 should be green color",
+      "doneWhen": "The app does what the owner asked: \u0022No. 1 \u00B7 Dhaka\u0022 text color should be green",
       "built": false
     }
   ],
