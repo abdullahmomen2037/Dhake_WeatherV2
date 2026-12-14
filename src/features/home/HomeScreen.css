@@ -98,7 +98,7 @@
     font-size: 3.1em;
     line-height: 0.82;
     padding-right: 0.08em;
-    color: hsl(var(--primary-text));
+    color: hsl(var(--info));
     font-weight: 600;
   }
   .hm-standfirst {
