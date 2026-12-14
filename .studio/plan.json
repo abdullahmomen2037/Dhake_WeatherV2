@@ -1,16 +1,16 @@
 {
-  "plan": 4,
-  "title": "Blue Celsius symbol",
+  "plan": 5,
+  "title": "Blue D in the headline",
   "buildNow": [
-    "T08"
+    "T09"
   ],
   "steps": [
     {
-      "key": "T08",
-      "title": "Blue Celsius symbol",
+      "key": "T09",
+      "title": "Blue D in the headline",
       "covers": [],
       "redraws": null,
-      "doneWhen": "The app does what the owner asked: \u0022D Celsius\u0022 color should be blue",
+      "doneWhen": "The app does what the owner asked: this D color should be Blue",
       "built": false
     }
   ],

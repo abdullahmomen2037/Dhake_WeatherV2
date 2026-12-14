@@ -1,11 +1,11 @@
-# Plan 4 · Blue Celsius symbol
+# Plan 5 · Blue D in the headline
 
-The °C mark beside Dhaka's temperature changes colour: from the current text colour to blue, on Home.
+The big capital D at the start of the Home headline goes from red to blue; the rest of the headline stays as it is.
 
 **Build steps**
-- [ ] **T08 Blue Celsius symbol** — "D Celsius" color should be blue Done when The app does what the owner asked: "D Celsius" color should be blue
+- [ ] **T09 Blue D in the headline** — this D color should be Blue Done when The app does what the owner asked: this D color should be Blue
 
-Build now: T08
+Build now: T09
 
 ## The project
 

@@ -1,4 +1,0 @@
-{"type":"step_started","step":"T08"}
-{"type":"feature_started","feature":"T08"}
-{"type":"check_verified","check":"T08 AC1","by":"ran","how":"npm run build passed; compiled dist CSS shows hm-temp sup{color:hsl(var(--info))}. --info is blue in light (205.2 100% 36.9%) and dark (207.9 69% 49.4%), so the D Celsius degree symbol renders blue in both modes."}
-{"type":"step_done","step":"T08"}
