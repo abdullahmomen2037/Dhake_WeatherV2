@@ -5,12 +5,14 @@ import { LoginPage } from "../../features/auth/LoginPage";
 import { NotFoundPage } from "../../features/auth/NotFoundPage";
 import { HomeScreen } from "../../features/home/HomeScreen";
 import { AboutScreen } from "../../features/about/AboutScreen";
+import { ContactScreen } from "../../features/contact/ContactScreen";
 import { EditorScreen } from "../../features/editor/EditorScreen";
 import { RequireEditor } from "./editorGuard";
 
 const visitorRoutes = {
   "/": HomeScreen,
-  "/about": AboutScreen
+  "/about": AboutScreen,
+  "/contact": ContactScreen
 } as const;
 
 export function AppRouter() {

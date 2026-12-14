@@ -1,0 +1,5 @@
+{"type":"step_started","step":"T05"}
+{"type":"check_verified","check":"ST-03 AC1","by":"ran","how":"Ran the real contactApi isMessageValid with Rahim/rahim@example.com/Is the site free? -> true; ContactScreen sends then shows t(\"contact.saved\") = \"Thanks, your message is with the team.\""}
+{"type":"check_verified","check":"ST-03 AC2","by":"ran","how":"Ran the real isMessageValid with an empty message -> false; ContactScreen sets invalid and shows t(\"contact.invalid\") = \"Please fill in your name, email and message.\""}
+{"type":"check_verified","check":"ST-03 AC3","by":"read","how":"blocks data rules policy get ContactMessage shows read op Custom for role editor; MessagesSection renders item.name, item.message and item.email via useContactMessages."}
+{"type":"step_done","step":"T05"}

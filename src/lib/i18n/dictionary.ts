@@ -98,7 +98,25 @@ export const defaultDictionary = {
   "editor.field.message": "Message",
   "editor.field.startsOn": "Starts on",
   "editor.field.endsOn": "Ends on",
-  "editor.field.published": "Published"
+  "editor.field.published": "Published",
+
+  "editor.messagesFailed": "The messages couldn't be loaded just now. Please try again.",
+  "editor.msg.removeFailed": "The message could not be removed. Please try again.",
+  "editor.msg.name": "Name",
+  "editor.msg.email": "Email",
+  "editor.msg.arrived": "Arrived",
+
+  "contact.title": "Contact",
+  "contact.lede": "Write to the team behind Dhaka Weather. Your message is kept for them to read, and no reply is sent by email.",
+  "contact.rubric": "Write to us",
+  "contact.field.name": "Your name",
+  "contact.field.email": "Email",
+  "contact.field.message": "Message",
+  "contact.send": "Send",
+  "contact.sending": "Sending",
+  "contact.saved": "Thanks, your message is with the team.",
+  "contact.invalid": "Please fill in your name, email and message.",
+  "contact.failed": "Your message could not be sent. Please try again."
 } as const;
 
 export type TranslationKey = keyof typeof defaultDictionary;
