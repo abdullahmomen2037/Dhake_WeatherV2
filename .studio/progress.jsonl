@@ -20,3 +20,5 @@
 {"type":"assumption","feature":"ED-01","text":"Editors are added in the project's user settings with the Editor role; this step builds the area and role gate, not an in-app invite screen, since ED-01 does not ask for one."}
 {"type":"check_verified","check":"T04 build","by":"ran","how":"npm run lint and npm run build both pass; dist/index.html written at the workspace root."}
 {"type":"step_done","step":"T04"}
+{"type":"step_started","step":"T05"}
+{"type":"feature_started","feature":"ST-03"}

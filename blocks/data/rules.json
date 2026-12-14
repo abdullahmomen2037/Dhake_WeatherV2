@@ -1,9 +1,61 @@
 {
   "security": [
-    { "schemaName": "Announcement", "operation": 0, "policyType": 0, "accessLevel": 2, "fieldNames": [] },
-    { "schemaName": "Announcement", "operation": 1, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
-    { "schemaName": "Announcement", "operation": 2, "policyType": 0, "accessLevel": 3, "fieldNames": [] },
-    { "schemaName": "Announcement", "operation": 3, "policyType": 0, "accessLevel": 3, "fieldNames": [] }
+    {
+      "schemaName": "Announcement",
+      "operation": 0,
+      "policyType": 0,
+      "accessLevel": 2,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "Announcement",
+      "operation": 1,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "Announcement",
+      "operation": 2,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "Announcement",
+      "operation": 3,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "ContactMessage",
+      "operation": 0,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "ContactMessage",
+      "operation": 1,
+      "policyType": 0,
+      "accessLevel": 2,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "ContactMessage",
+      "operation": 2,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    },
+    {
+      "schemaName": "ContactMessage",
+      "operation": 3,
+      "policyType": 0,
+      "accessLevel": 3,
+      "fieldNames": []
+    }
   ],
   "policies": [
     {
@@ -18,7 +70,14 @@
       "ruleGroup": {
         "logicalOperator": 0,
         "rules": [
-          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
         ],
         "nestedGroups": []
       }
@@ -35,7 +94,14 @@
       "ruleGroup": {
         "logicalOperator": 0,
         "rules": [
-          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
         ],
         "nestedGroups": []
       }
@@ -52,7 +118,62 @@
       "ruleGroup": {
         "logicalOperator": 0,
         "rules": [
-          { "leftSource": 0, "leftOperand": "Roles", "operator": 6, "rightSource": 2, "rightOperand": "", "staticValue": "editor" }
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
+        ],
+        "nestedGroups": []
+      }
+    },
+    {
+      "schemaName": "ContactMessage",
+      "policyName": "editor-read-messages",
+      "policyDescription": "Editors read the messages visitors send",
+      "policyType": 0,
+      "operation": 0,
+      "fieldNames": [],
+      "priority": 0,
+      "isAllowPolicy": true,
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
+        ],
+        "nestedGroups": []
+      }
+    },
+    {
+      "schemaName": "ContactMessage",
+      "policyName": "editor-delete-messages",
+      "policyDescription": "Editors remove a message once read",
+      "policyType": 0,
+      "operation": 3,
+      "fieldNames": [],
+      "priority": 0,
+      "isAllowPolicy": true,
+      "ruleGroup": {
+        "logicalOperator": 0,
+        "rules": [
+          {
+            "leftSource": 0,
+            "leftOperand": "Roles",
+            "operator": 6,
+            "rightSource": 2,
+            "rightOperand": "",
+            "staticValue": "editor"
+          }
         ],
         "nestedGroups": []
       }
