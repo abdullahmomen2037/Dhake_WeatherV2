@@ -1,4 +1,0 @@
-{"type":"step_started","step":"T09"}
-{"type":"feature_started","feature":"T09"}
-{"type":"check_verified","check":"T09 AC1","by":"ran","how":"Built the bundle; dist CSS shows .hm-drop{...color:hsl(var(--info))...}, which is the blue token (info hue ~205deg) in light and dark."}
-{"type":"step_done","step":"T09"}

@@ -1,11 +1,11 @@
-# Plan 5 · Blue D in the headline
+# Plan 6 · Centered alignment on Home
 
-The big capital D at the start of the Home headline goes from red to blue; the rest of the headline stays as it is.
+On Home, the text sits in the middle of the page: the headline "Dhaka weather, right now", the line under it, the weather panel and the announcements are centered instead of lined up on the left edge.
 
 **Build steps**
-- [ ] **T09 Blue D in the headline** — this D color should be Blue Done when The app does what the owner asked: this D color should be Blue
+- [ ] **T10 Centered alignment on Home** — alignment should be in center Done when The app does what the owner asked: alignment should be in center
 
-Build now: T09
+Build now: T10
 
 ## The project
 

@@ -1,16 +1,16 @@
 {
-  "plan": 5,
-  "title": "Blue D in the headline",
+  "plan": 6,
+  "title": "Centered alignment on Home",
   "buildNow": [
-    "T09"
+    "T10"
   ],
   "steps": [
     {
-      "key": "T09",
-      "title": "Blue D in the headline",
+      "key": "T10",
+      "title": "Centered alignment on Home",
       "covers": [],
       "redraws": null,
-      "doneWhen": "The app does what the owner asked: this D color should be Blue",
+      "doneWhen": "The app does what the owner asked: alignment should be in center",
       "built": false
     }
   ],
