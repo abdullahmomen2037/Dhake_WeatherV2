@@ -1,74 +1,18 @@
 {
-  "plan": 1,
-  "title": "First version",
+  "plan": 2,
+  "title": "Green site name",
   "buildNow": [
-    "T05"
+    "T06"
   ],
   "steps": [
     {
-      "key": "T01",
-      "title": "The site\u0027s pages and top bar",
-      "covers": [
-        "ST-01",
-        "ST-02"
-      ],
+      "key": "T06",
+      "title": "Green site name",
+      "covers": [],
       "redraws": null,
-      "doneWhen": "ST-01 AC1\u2013AC2 and ST-02 AC1 hold",
-      "built": true
-    },
-    {
-      "key": "T02",
-      "title": "Today\u0027s weather on Home",
-      "covers": [
-        "WX-01"
-      ],
-      "redraws": null,
-      "doneWhen": "WX-01 AC1\u2013AC2 hold",
-      "built": true
-    },
-    {
-      "key": "T03",
-      "title": "The next five days",
-      "covers": [
-        "WX-02"
-      ],
-      "redraws": null,
-      "doneWhen": "WX-02 AC1\u2013AC2 hold",
-      "built": true
-    },
-    {
-      "key": "T04",
-      "title": "Announcements on Home and the editors\u0027 area",
-      "covers": [
-        "WX-03",
-        "ED-01"
-      ],
-      "redraws": null,
-      "doneWhen": "WX-03 AC1\u2013AC3 and ED-01 AC1\u2013AC3 hold",
-      "built": true
-    },
-    {
-      "key": "T05",
-      "title": "Contact form and the messages the team reads",
-      "covers": [
-        "ST-03"
-      ],
-      "redraws": null,
-      "doneWhen": "ST-03 AC1\u2013AC3 hold",
+      "doneWhen": "The app does what the owner asked: \u0022No. 1 \u00B7 Dhaka\u0022 should be green color",
       "built": false
     }
   ],
-  "features": [
-    {
-      "key": "ST-03",
-      "name": "Contact page and form",
-      "area": "Pages",
-      "change": "add",
-      "checks": [
-        "ST-03 AC1",
-        "ST-03 AC2",
-        "ST-03 AC3"
-      ]
-    }
-  ]
+  "features": []
 }
