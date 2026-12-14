@@ -10,5 +10,11 @@
   },
   "localization": {
     "dictionaries": "blocks/localization"
+  },
+  "repo": {
+    "branch": "main",
+    "fullName": "abdullahmomen2037/Dhake_WeatherV2",
+    "provider": "github",
+    "url": "https://github.com/abdullahmomen2037/Dhake_WeatherV2"
   }
 }
